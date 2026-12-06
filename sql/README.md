@@ -1,4 +1,4 @@
-# Step 2 database migrations
+# Database migrations
 
 Migrations 001-007 are copied unchanged from the accepted Step 2 snapshot.
 Apply them in numeric order only to a dedicated, prepared PostgreSQL database.
@@ -25,3 +25,19 @@ The offline tests do not apply migrations or access PostgreSQL. The lab's
 `spine.database.connect_database` retains its original database/role/port defaults;
 review it before connecting tools to a new environment. Other command-line
 tools expose connection arguments. Consult each tool before choosing a target.
+
+## Step 4 and shared schema prerequisites
+
+Files 008-017 add manager work, evidence views, cases, scheduling and closure.
+The installed manager snapshot also requires lifecycle contracts 025 and 028,
+whose dependency chain includes shared schema files 018-024 and 026-027.
+These shared schema files do not publish the later worker implementations.
+
+Several later files explicitly require the development database
+`spine_step5_dev`. Preserve their database guards and required roles.
+These migrations are not automatically compatible with older
+`spine_step4_dev` verification fixtures.
+
+Read the [manager migration guide](../docs/step-04-persistent-manager/migrations.md)
+and [verification guide](../docs/step-04-persistent-manager/verification.md).
+The publication helper never applies SQL.
