@@ -48,3 +48,6 @@ htmlcov/
 .pgpass
 pgpass.conf
 /results/
+
+# Reviewed local lifecycle policy for the later integrated runtime
+/config/case_lifecycle.json

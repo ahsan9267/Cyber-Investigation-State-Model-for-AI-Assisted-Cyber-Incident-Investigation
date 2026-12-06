@@ -1,0 +1,5 @@
+{
+  "schema_version": "case_lifecycle_policy/1",
+  "inactivity_seconds": 1800,
+  "allow_requirement_sufficiency_dormancy": false
+}
