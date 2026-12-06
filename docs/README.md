@@ -13,5 +13,12 @@
 | Step 2 implementation | [Ingestion and normalization](step-02-ingestion-normalization/README.md) |
 | Step 2 verification | [Results and limits](step-02-ingestion-normalization/verification.md) |
 
+| Step 3 implementation | [Alert association](step-03-alert-association/README.md) |
+| Step 3 verification | [Controls and research limits](step-03-alert-association/verification.md) |
+| Step 4 implementation | [Persistent manager](step-04-persistent-manager/README.md) |
+| Step 4 migrations | [Dependencies and database guards](step-04-persistent-manager/migrations.md) |
+| Step 4 verification | [Check families and acceptance evidence](step-04-persistent-manager/verification.md) |
+| Step 4 frontend handoff | [Retained evidence contract](step-04-persistent-manager/handoff.md) |
+
 Historic evidence keeps its original dates. Distinguish implementation, synthetic
 verification, deployment and formal live acceptance when describing results.

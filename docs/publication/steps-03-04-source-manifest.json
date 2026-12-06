@@ -1,0 +1,1904 @@
+{
+  "schema": "spine_step3_step4_publication/1",
+  "baseline_commit": "b3777343dd5076b99efe32d492460eee21b01184",
+  "source_snapshot": {
+    "name": "SPINE_Publication_Source_Review_20261123T130154187Z.txt",
+    "exported_utc": "2026-11-23T13:01:54.2029203Z",
+    "source_file_count": 275,
+    "baseline_file_count": 125
+  },
+  "publication_scope": "Step 3 association and Step 4 manager source; shared schema prerequisites; historical verification tools; current verification and handoff documentation.",
+  "commit_plan": {
+    "total": 100,
+    "per_person": {
+      "ahsan": 50,
+      "mubbashir": 50
+    },
+    "meaning": "Publication of existing source and new documentation. Commits use actual execution dates; no development-date claim."
+  },
+  "source_processing": "Code and SQL are copied from the snapshot with CRLF normalized to LF. No runtime behavior is changed.",
+  "research_status": "No completed paper-to-rule research gate is asserted for association policy alert_association/1.6.0.",
+  "later_runtime_limits": [
+    "Requirement-based lifecycle maintenance retains deferred dependencies on later investigation providers which are not published here.",
+    "Migrations 018-024 and 026-027 are shared prerequisites of the current lifecycle schema, not delivered later-stage worker implementations.",
+    "Historical database tools keep their original target/fixture assumptions; preparation of this publication did not run backend tests."
+  ],
+  "source_files": [
+    {
+      "path": "docs/step-03-alert-association/README.md",
+      "owner": "ahsan",
+      "commit_sequence": 1,
+      "day": 1,
+      "published_sha256": "83a005684513ce6b059869f2f6eda1b632702b1257242f5374dde90a17603921",
+      "published_git_blob": "99d235edc781ecb73e0bd108004606f738ed0d2d",
+      "baseline_git_blob": null,
+      "size_bytes": 2962,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "src/spine/occurrences.py",
+      "owner": "ahsan",
+      "commit_sequence": 2,
+      "day": 1,
+      "published_sha256": "f580a1be02e9aba0562b14773f8935330373c86380d7643d2519b7cad86ebc9f",
+      "published_git_blob": "8a66ff72826c094eb5fe5ae31d067f36d1ba1fd0",
+      "baseline_git_blob": null,
+      "size_bytes": 3408,
+      "source_snapshot_sha256": "92939238e841ccf8ae5b3b59ff93f38a9189c82bcd27e27e193c71f96bdd673c",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/association_profiles.py",
+      "owner": "ahsan",
+      "commit_sequence": 3,
+      "day": 1,
+      "published_sha256": "a98ecc6eb9a56db456308fd17b744e1298746fc6652eb0720d77387b3da7fde5",
+      "published_git_blob": "249b61e3aff1b53f96ef285b03dc4eb6f6fa55ad",
+      "baseline_git_blob": null,
+      "size_bytes": 11988,
+      "source_snapshot_sha256": "a98ecc6eb9a56db456308fd17b744e1298746fc6652eb0720d77387b3da7fde5",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/association.py",
+      "owner": "ahsan",
+      "commit_sequence": 4,
+      "day": 1,
+      "published_sha256": "eed683d49f96b9d9971f463ee3a298d09e51d5887cab8e957a30ba1ab6f2c43b",
+      "published_git_blob": "eac6b482a56e9dcf592ce93112310cbc1a79f5fa",
+      "baseline_git_blob": null,
+      "size_bytes": 22443,
+      "source_snapshot_sha256": "5d54b11d0cb4a7344684078b5864ba42352336f50919f5e1ce90f2f9e5a6bb6b",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/association_prototype.py",
+      "owner": "ahsan",
+      "commit_sequence": 5,
+      "day": 2,
+      "published_sha256": "0c87bedb18fe5e8e0705fb302d599d51a88bfbfb97bafd3731770a69f82fbd9c",
+      "published_git_blob": "a0a47417911e9b1b194b2cfad7604e6f8844d2d5",
+      "baseline_git_blob": null,
+      "size_bytes": 14242,
+      "source_snapshot_sha256": "476d92adfa26943a1574ac6b4e8a043d6b664d083d1f7e25069cd6f90b23ff93",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/association_v2.py",
+      "owner": "ahsan",
+      "commit_sequence": 6,
+      "day": 2,
+      "published_sha256": "6c420988e316faca5dad28e174e4bc413f0cf3422677b481be44a705833668b5",
+      "published_git_blob": "5ccd3dea7224b695c24ee2ae8fa32fddb7c15ee1",
+      "baseline_git_blob": null,
+      "size_bytes": 13952,
+      "source_snapshot_sha256": "6c420988e316faca5dad28e174e4bc413f0cf3422677b481be44a705833668b5",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/ait_dataset.py",
+      "owner": "ahsan",
+      "commit_sequence": 7,
+      "day": 2,
+      "published_sha256": "9994622764b3adc3237a00607d6951e91a8ece034df360045d7239448c98f720",
+      "published_git_blob": "98652cae12b536507379d6a671456d97ad800b9c",
+      "baseline_git_blob": null,
+      "size_bytes": 9814,
+      "source_snapshot_sha256": "f9402d2f11ae8b433f4ca0830c72c727d15b4b28cf889afb6e4bc615ac4d1590",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/evidence.py",
+      "owner": "ahsan",
+      "commit_sequence": 8,
+      "day": 2,
+      "published_sha256": "b5f3644813ac3fb42411a282944faf8eeb2aa25af397a7c9fe86fa59b016a577",
+      "published_git_blob": "0e201e98c0190ed79c8ac6b1121fd6c3fd02bd6a",
+      "baseline_git_blob": null,
+      "size_bytes": 5242,
+      "source_snapshot_sha256": "0b5e0a09cc84fdd804c88472fd499f88136f7b495bf4cbcde8d8dc13cc65edfd",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/008_investigation_work.sql",
+      "owner": "ahsan",
+      "commit_sequence": 9,
+      "day": 3,
+      "published_sha256": "27fd9a5155796ab6d9115284bd183c47db1186661b2963086c51f1e3d7c72af9",
+      "published_git_blob": "60ceb1d30b53fe50844df7946c8f131736051bdc",
+      "baseline_git_blob": null,
+      "size_bytes": 2745,
+      "source_snapshot_sha256": "6e37ebf684d0501f38c976dc68cd1fd57828e262c36b31b342fe165078ace479",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/009_investigation_cases.sql",
+      "owner": "ahsan",
+      "commit_sequence": 10,
+      "day": 3,
+      "published_sha256": "5b0c987c48de5ba0edb31582f935763c27d2ecfe59ec186b61a842b214d97d90",
+      "published_git_blob": "0e9267a52f4a56ec53d731aa7a4d937e234c838b",
+      "baseline_git_blob": null,
+      "size_bytes": 8265,
+      "source_snapshot_sha256": "a7bed1e8ba69471288af63f0072cb870fe7bfff5cb7a69a8754c33d72dc9e649",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_database.py",
+      "owner": "ahsan",
+      "commit_sequence": 11,
+      "day": 3,
+      "published_sha256": "6b6eeb7a4d79553ea45d371360be220cc92cd0b8cbc81a0af925e2072f5ff8a3",
+      "published_git_blob": "721e9691c1c1258c13f8f09fe13374034fcf050d",
+      "baseline_git_blob": null,
+      "size_bytes": 2142,
+      "source_snapshot_sha256": "fc692e87755076c3523e15c405f35941bed6bc124f9a8fdbab3f3a33d10b9967",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_views.py",
+      "owner": "ahsan",
+      "commit_sequence": 12,
+      "day": 3,
+      "published_sha256": "f4e5482ae0441e4d7258c01cc8697315703f5067ff5360f34cd6a0666bc2a830",
+      "published_git_blob": "3cacc8ba4e421a9fe35da533e92f25bb74943fe4",
+      "baseline_git_blob": null,
+      "size_bytes": 7792,
+      "source_snapshot_sha256": "e214ab98f884d6f85b8a82a18db22d0ce09046e3c3aad2097f4fa41e4df64329",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_snapshot.py",
+      "owner": "ahsan",
+      "commit_sequence": 13,
+      "day": 4,
+      "published_sha256": "594fe79740e57295eceec95709c8b401c908b67236ef65cc5b1733977ac044d8",
+      "published_git_blob": "8d86867f19888ca2f7773894637d5fd9284812dd",
+      "baseline_git_blob": null,
+      "size_bytes": 6557,
+      "source_snapshot_sha256": "a4a84c64841167a940790ccd0f08ac92bb06d73edbe0331504f7f3d484e0739e",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_snapshot_storage.py",
+      "owner": "ahsan",
+      "commit_sequence": 14,
+      "day": 4,
+      "published_sha256": "c1842249bc32dc3fc988fcc1c8b565b537272301251efb3062384280a8b0f935",
+      "published_git_blob": "81ebaf3efca3fca0c8ba54f3d6a72f0d820ea8a4",
+      "baseline_git_blob": null,
+      "size_bytes": 5485,
+      "source_snapshot_sha256": "c1842249bc32dc3fc988fcc1c8b565b537272301251efb3062384280a8b0f935",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/010_investigation_conflicts.sql",
+      "owner": "ahsan",
+      "commit_sequence": 15,
+      "day": 4,
+      "published_sha256": "60440e9552b8e7ce9a0abb6bc1fed2be8b61e13f4ae46be7e12d9ab0ba99fd54",
+      "published_git_blob": "18533a866635fb47c22a0302c1f601184dbea2b7",
+      "baseline_git_blob": null,
+      "size_bytes": 1853,
+      "source_snapshot_sha256": "7db7154e06d6274e4001cef9b9f351cf2c7164ddf498639430aaecec125abde8",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/011_investigation_work_attempts.sql",
+      "owner": "ahsan",
+      "commit_sequence": 16,
+      "day": 4,
+      "published_sha256": "8e632ac55320f6f9b7cd7f010a5d5cc4c2a9332af776abcd54d6b630bfcb62e5",
+      "published_git_blob": "714116c83338870d8f02a87254171960bbe1b966",
+      "baseline_git_blob": null,
+      "size_bytes": 935,
+      "source_snapshot_sha256": "1df050dcef1dc761117dc711c487a467cd2ea2e86f85a827d170f150ddb7b395",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/012_investigation_reassessments.sql",
+      "owner": "ahsan",
+      "commit_sequence": 17,
+      "day": 5,
+      "published_sha256": "b30a2cf54be90cf8934a4d6c74d3d88894a6a56f840a013eed8ab9d4e881187d",
+      "published_git_blob": "b66a0569f4a8f35c1067bf9c2583b6d221ccf840",
+      "baseline_git_blob": null,
+      "size_bytes": 1901,
+      "source_snapshot_sha256": "2aa998858e903babb010e34091856cdd2ecd52396286af26572f822542e39400",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_reassessment.py",
+      "owner": "ahsan",
+      "commit_sequence": 18,
+      "day": 5,
+      "published_sha256": "24a77dd02b04d5655b17ebeb1e5f4be9268b103385fefc805f94413d83db51fd",
+      "published_git_blob": "74727c9ce738d0126a1f2e0b1a45570d78f6d00c",
+      "baseline_git_blob": null,
+      "size_bytes": 13930,
+      "source_snapshot_sha256": "68583594f4211a93b6ffd35bab5488278ad6ea15401f3b5b77a4bed1d0ee375c",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/013_investigation_work_requeues.sql",
+      "owner": "ahsan",
+      "commit_sequence": 19,
+      "day": 5,
+      "published_sha256": "f44be09a92b05364d1902cce6a499223239f623ea365a06cc9f6435339aa133a",
+      "published_git_blob": "f4bad12e61258fa3d2c1bd2586add3f0df50ca8f",
+      "baseline_git_blob": null,
+      "size_bytes": 850,
+      "source_snapshot_sha256": "e6a589d3c9bd29945ffde0df32c9f719cba93cb45ed3408b1c623520e44a8df2",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_recovery.py",
+      "owner": "ahsan",
+      "commit_sequence": 20,
+      "day": 6,
+      "published_sha256": "808ad5de98b05d0a887cfa4d2b00fb5386319e4dbea6a58a94b3ddcdf3deba57",
+      "published_git_blob": "6703d4962a336ce7bf479d46e428531dd0bf81c1",
+      "baseline_git_blob": null,
+      "size_bytes": 6344,
+      "source_snapshot_sha256": "ac98a9464f5fb3e2f4559beae9d6f1535975955370ef06ed4f163da57af225a9",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/014_investigation_scheduling.sql",
+      "owner": "ahsan",
+      "commit_sequence": 21,
+      "day": 6,
+      "published_sha256": "65f651248348457ea3afe15c145ee9eacb71a9b0812e0c55f891e56985a49ede",
+      "published_git_blob": "95fd938589d63169082cbec3f5fc60ce2c98a9cc",
+      "baseline_git_blob": null,
+      "size_bytes": 1374,
+      "source_snapshot_sha256": "b2e9073080299e2796b65929bce0cd830f506d2564692d58efdd9bb938ee546d",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_scheduling.py",
+      "owner": "ahsan",
+      "commit_sequence": 22,
+      "day": 6,
+      "published_sha256": "553159b3cfdfc52bb0ab56ea70675056990d2044db40ac56dcec61e642fe6c37",
+      "published_git_blob": "4b9172edab9b08e4408af3a656f44fb6a49437f2",
+      "baseline_git_blob": null,
+      "size_bytes": 8222,
+      "source_snapshot_sha256": "553159b3cfdfc52bb0ab56ea70675056990d2044db40ac56dcec61e642fe6c37",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/015_investigation_alert_scheduling.sql",
+      "owner": "ahsan",
+      "commit_sequence": 23,
+      "day": 7,
+      "published_sha256": "3a7fa32ee2567fb66697f0c5f9a71732b14f9d5a216f438ae0cccf4259eba8b1",
+      "published_git_blob": "de0a09fd481929b5bfa10fbb7385c2b0578f8d98",
+      "baseline_git_blob": null,
+      "size_bytes": 1569,
+      "source_snapshot_sha256": "8853e1af2bf0ef4a4771512520e7f9cf804bd5f545e78674c9f5f0963f5d5ca3",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_classification.py",
+      "owner": "ahsan",
+      "commit_sequence": 24,
+      "day": 7,
+      "published_sha256": "6fef417714ca557d0364974731bfe697b6b1193b17512172b8cf4d5095e94683",
+      "published_git_blob": "dac195104d5a1c5ed0b7b6148f66c5787a76685d",
+      "baseline_git_blob": null,
+      "size_bytes": 6799,
+      "source_snapshot_sha256": "beba418cf4832cd8152baebf1cb72ac1a51e3d80bd09a819c44ddb37dcf39f0b",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_gaps.py",
+      "owner": "ahsan",
+      "commit_sequence": 25,
+      "day": 7,
+      "published_sha256": "5c15b79147f9484056584c3b4f90bf355e4ae8f56b1951e8cb65842cd94d16d7",
+      "published_git_blob": "54af339eb5e388f21291346533d167559145106b",
+      "baseline_git_blob": null,
+      "size_bytes": 6497,
+      "source_snapshot_sha256": "5ab858814e75b3e8c74af7205b7a908d63213887c5731cc2edbc1f3b4b58875a",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/016_investigation_recent_alert_policy.sql",
+      "owner": "ahsan",
+      "commit_sequence": 26,
+      "day": 8,
+      "published_sha256": "8834e38327c94729d4e680df9a42ad18ad66db4bd91a566bba1e2727460dc4d3",
+      "published_git_blob": "48a8b3622a4d6c09a3a78f23f5724b8a153409c8",
+      "baseline_git_blob": null,
+      "size_bytes": 743,
+      "source_snapshot_sha256": "b8f329d7ead26adc2349f1d086646d5f3555f655dc5e27fd6707111343ab490b",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_recent_policy.py",
+      "owner": "ahsan",
+      "commit_sequence": 27,
+      "day": 8,
+      "published_sha256": "40adcaf9fe7a3e724048146e87c67214c6c43bbadf95b1d13621433b716be0a7",
+      "published_git_blob": "7e7c178c4afb4311ae286c076b13cc1691cdb31e",
+      "baseline_git_blob": null,
+      "size_bytes": 3785,
+      "source_snapshot_sha256": "38fb253c82ad7a7175059250e979ef8763181b07b2abfac915e71ec0abe9c012",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_alert_scheduling.py",
+      "owner": "ahsan",
+      "commit_sequence": 28,
+      "day": 8,
+      "published_sha256": "957b1ca209f9db7b5c8b2cc83833e771476db0421b416b0e846818767f684b2d",
+      "published_git_blob": "03f0d1747ff7fdf5aee69b0daaca3e458c7c1600",
+      "baseline_git_blob": null,
+      "size_bytes": 14939,
+      "source_snapshot_sha256": "4d7da35e1b8695e4e23f27184ad2c5fe0917fbfcb9bd03588812300dc101a677",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_work.py",
+      "owner": "ahsan",
+      "commit_sequence": 29,
+      "day": 8,
+      "published_sha256": "8aa671c90580ba74142840caa55e6cffa98edec27843b4d83ce8c1099c10d9b1",
+      "published_git_blob": "325f18c5a50db37409e2bd4a2b96154d08f003dc",
+      "baseline_git_blob": null,
+      "size_bytes": 4575,
+      "source_snapshot_sha256": "8aa671c90580ba74142840caa55e6cffa98edec27843b4d83ce8c1099c10d9b1",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/017_investigation_case_closure.sql",
+      "owner": "ahsan",
+      "commit_sequence": 30,
+      "day": 9,
+      "published_sha256": "9103e37d46924f094367018a21fa9ffe90e2868fbf704bc1487b3268f302cf58",
+      "published_git_blob": "4fcb0797ffa7d5fa2e7ca755456aebdd21dda0c0",
+      "baseline_git_blob": null,
+      "size_bytes": 1828,
+      "source_snapshot_sha256": "d88708bd30a3b68ef1708c1914498d367844a86981789e032177e2bf939527ae",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_lifecycle.py",
+      "owner": "ahsan",
+      "commit_sequence": 31,
+      "day": 9,
+      "published_sha256": "c08e05cc4d3ad10097d55ec9481735d94801b97b0d707838b77b3b21963aae94",
+      "published_git_blob": "8d8facbb0abca2d7e9d13bb7b1592056870c948d",
+      "baseline_git_blob": null,
+      "size_bytes": 10161,
+      "source_snapshot_sha256": "5974d549569e95d08f9df829bfacfdee2d6def74164d24e7778b476c20ada761",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/018_cyber_investigation_state.sql",
+      "owner": "ahsan",
+      "commit_sequence": 32,
+      "day": 9,
+      "published_sha256": "8f64fb14ef167749e19045bf6e508c6665bffae04cebdf9e30cacd7c8bb579e6",
+      "published_git_blob": "811d1fcd52166f89b8a07a052aafcc06aac387bd",
+      "baseline_git_blob": null,
+      "size_bytes": 3939,
+      "source_snapshot_sha256": "8f64fb14ef167749e19045bf6e508c6665bffae04cebdf9e30cacd7c8bb579e6",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/019_cyber_investigation_question_history.sql",
+      "owner": "ahsan",
+      "commit_sequence": 33,
+      "day": 9,
+      "published_sha256": "72baf757632bccee564741b97e7e1050af03a1ee28a4b1a9873e23056c62d8a6",
+      "published_git_blob": "1704bb104b9c78d23707c6c7100f109f7cb67be0",
+      "baseline_git_blob": null,
+      "size_bytes": 3592,
+      "source_snapshot_sha256": "72baf757632bccee564741b97e7e1050af03a1ee28a4b1a9873e23056c62d8a6",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/020_investigation_search_results.sql",
+      "owner": "ahsan",
+      "commit_sequence": 34,
+      "day": 10,
+      "published_sha256": "8147a0fad581f69474d87afff84352dd1feef01edadbe61493b0afb6f032d1a4",
+      "published_git_blob": "1ecec8b7d1ca1669308efcaffa4be4e08d5d5d30",
+      "baseline_git_blob": null,
+      "size_bytes": 3084,
+      "source_snapshot_sha256": "8147a0fad581f69474d87afff84352dd1feef01edadbe61493b0afb6f032d1a4",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/021_investigation_search_history.sql",
+      "owner": "ahsan",
+      "commit_sequence": 35,
+      "day": 10,
+      "published_sha256": "f98a0521e3bf19ba086f0b1c7acdf2ce9838ab67cfdad9545a4dc75445bf1379",
+      "published_git_blob": "cc85a637bcf8ce12ea71a4e45269214399454b87",
+      "baseline_git_blob": null,
+      "size_bytes": 4392,
+      "source_snapshot_sha256": "f98a0521e3bf19ba086f0b1c7acdf2ce9838ab67cfdad9545a4dc75445bf1379",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/022_investigation_sufficiency.sql",
+      "owner": "ahsan",
+      "commit_sequence": 36,
+      "day": 10,
+      "published_sha256": "68b5dff2570202c577c84ca3300994fa5d0b5b10096e0bc09870437fc378c107",
+      "published_git_blob": "9f6bae2c68f414db2d1fb02bca2ff70fbd1a212d",
+      "baseline_git_blob": null,
+      "size_bytes": 1115,
+      "source_snapshot_sha256": "68b5dff2570202c577c84ca3300994fa5d0b5b10096e0bc09870437fc378c107",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/023_sysmon_network_window_index.sql",
+      "owner": "ahsan",
+      "commit_sequence": 37,
+      "day": 10,
+      "published_sha256": "cbc13a586481eee3ac47e73670a716a386eb234b8de09ba464c931a5f80c7aa7",
+      "published_git_blob": "eae3748b2dc1f70d29ac4e06a8e48d5e57eb571b",
+      "baseline_git_blob": null,
+      "size_bytes": 3706,
+      "source_snapshot_sha256": "cbc13a586481eee3ac47e73670a716a386eb234b8de09ba464c931a5f80c7aa7",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/024_profile_acquisition_windows.sql",
+      "owner": "ahsan",
+      "commit_sequence": 38,
+      "day": 11,
+      "published_sha256": "2769d78cc14065180f8c4010ab80a910129e5350748918f832d662682fdb4c85",
+      "published_git_blob": "12a9f58fb1c157225b0ea39cdb5eec2d43b0f2e0",
+      "baseline_git_blob": null,
+      "size_bytes": 3901,
+      "source_snapshot_sha256": "2769d78cc14065180f8c4010ab80a910129e5350748918f832d662682fdb4c85",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/025_investigation_lifecycle.sql",
+      "owner": "ahsan",
+      "commit_sequence": 39,
+      "day": 11,
+      "published_sha256": "18df23ef58ccd9929e692e7d402b15c8f01b75dd13df40d9bbbddd05104ba116",
+      "published_git_blob": "d51cca3dbc30173a5f9f74de08905b23b90893f2",
+      "baseline_git_blob": null,
+      "size_bytes": 9363,
+      "source_snapshot_sha256": "18df23ef58ccd9929e692e7d402b15c8f01b75dd13df40d9bbbddd05104ba116",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/investigation_input_contract.py",
+      "owner": "ahsan",
+      "commit_sequence": 40,
+      "day": 11,
+      "published_sha256": "d5495e9d7a60ab57aaf15cf537ae959e4fbe1f6ad22c449d02f5aabde7852563",
+      "published_git_blob": "5b6a1ce25fda42fde31c4cf9f4c9282176ab4708",
+      "baseline_git_blob": null,
+      "size_bytes": 9148,
+      "source_snapshot_sha256": "d5495e9d7a60ab57aaf15cf537ae959e4fbe1f6ad22c449d02f5aabde7852563",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_activity.py",
+      "owner": "ahsan",
+      "commit_sequence": 41,
+      "day": 11,
+      "published_sha256": "85f1d383407948c42037f6781e49ea1549c13e38b5e68d153e5c51343f874d3a",
+      "published_git_blob": "53f6343296659c6c165ed38fed2172acd9801b56",
+      "baseline_git_blob": null,
+      "size_bytes": 18384,
+      "source_snapshot_sha256": "85f1d383407948c42037f6781e49ea1549c13e38b5e68d153e5c51343f874d3a",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_routing.py",
+      "owner": "ahsan",
+      "commit_sequence": 42,
+      "day": 12,
+      "published_sha256": "0a001447b187805c54a970af929f7a52ba0284010c12793b95a6fee2c56c7c93",
+      "published_git_blob": "6c29971b99c8882b343ea2ac62f0da030ed02128",
+      "baseline_git_blob": null,
+      "size_bytes": 16854,
+      "source_snapshot_sha256": "2773f4706fe110315aec16aa5501d27b685e641930b154d1f618abb709970abf",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_conflicts.py",
+      "owner": "ahsan",
+      "commit_sequence": 43,
+      "day": 12,
+      "published_sha256": "020e59ea3a2d6831fd389a70dce8e4318cd43f5f211e2784a56d8b839e3b4a7e",
+      "published_git_blob": "bc4ae13ba5ef61166caa0a05b4234e27a7cbc29f",
+      "baseline_git_blob": null,
+      "size_bytes": 12497,
+      "source_snapshot_sha256": "b1b4987913d5ade517af316fc3021001f424c837d89be2ce5cb4bca4c08b0441",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_worker.py",
+      "owner": "ahsan",
+      "commit_sequence": 44,
+      "day": 12,
+      "published_sha256": "fdd5f7f465da2dac8bbbdd51cb9ae81ef2e761fb29b6f7195bc0c2e748f5e298",
+      "published_git_blob": "b7475ef32f0b41cadc0331840917341e7cd5e23b",
+      "baseline_git_blob": null,
+      "size_bytes": 9711,
+      "source_snapshot_sha256": "fdd5f7f465da2dac8bbbdd51cb9ae81ef2e761fb29b6f7195bc0c2e748f5e298",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "src/spine/manager_handoff.py",
+      "owner": "ahsan",
+      "commit_sequence": 45,
+      "day": 13,
+      "published_sha256": "8250f825134a77153b1e4ef40374f4a83f6c71cce18a83eac1625ac2fe950285",
+      "published_git_blob": "e1106e66bf3ab6dad0749349ca70e340c5515755",
+      "baseline_git_blob": null,
+      "size_bytes": 11765,
+      "source_snapshot_sha256": "3d0c823ec0733e10426cc28ceb872cddd43d65e83c54c66cfc9b396f577dcce5",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/026_investigation_reasoning.sql",
+      "owner": "ahsan",
+      "commit_sequence": 46,
+      "day": 13,
+      "published_sha256": "e998ec84865a733e8d627e93e93a24e037aac3b9006abccfd71e9d31ede6875d",
+      "published_git_blob": "4d95900b64f12b61a1b8f947d1139a929df24810",
+      "baseline_git_blob": null,
+      "size_bytes": 13275,
+      "source_snapshot_sha256": "e998ec84865a733e8d627e93e93a24e037aac3b9006abccfd71e9d31ede6875d",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/027_case_output_release.sql",
+      "owner": "ahsan",
+      "commit_sequence": 47,
+      "day": 13,
+      "published_sha256": "ac28223cb94d689a2b6d2d40d09825a1717b1662e7e65c1440bd136dbdd60688",
+      "published_git_blob": "b54ef869f99b5a6b59008bbb261f5cc285c30341",
+      "baseline_git_blob": null,
+      "size_bytes": 5324,
+      "source_snapshot_sha256": "ac28223cb94d689a2b6d2d40d09825a1717b1662e7e65c1440bd136dbdd60688",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "sql/028_lifecycle_input_checks.sql",
+      "owner": "ahsan",
+      "commit_sequence": 48,
+      "day": 14,
+      "published_sha256": "64edf4030f345635a0c8ef837c9e658663f46cab830d257f1fc6bd6bf2711db4",
+      "published_git_blob": "b798decdc8d1db81458e125be8cd1b51619b1390",
+      "baseline_git_blob": null,
+      "size_bytes": 1341,
+      "source_snapshot_sha256": "64edf4030f345635a0c8ef837c9e658663f46cab830d257f1fc6bd6bf2711db4",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "docs/step-04-persistent-manager/README.md",
+      "owner": "ahsan",
+      "commit_sequence": 49,
+      "day": 14,
+      "published_sha256": "22bd6eebc9244002e1d18174a59817fb2fe2fd9fdad2359bcc1760052c365993",
+      "published_git_blob": "f12b64dc577b806a46a44176e019ac6a257156e8",
+      "baseline_git_blob": null,
+      "size_bytes": 3910,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "config/case_lifecycle.example.json",
+      "owner": "ahsan",
+      "commit_sequence": 49,
+      "day": 14,
+      "published_sha256": "a74e604342ebedd0d7e0141562f2a0f467f23053b793fad7ef822085dbec2310",
+      "published_git_blob": "854a2d5c7e87e3f8fe651c3f79a1ae1810658c6d",
+      "baseline_git_blob": null,
+      "size_bytes": 131,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": ".gitignore",
+      "owner": "ahsan",
+      "commit_sequence": 49,
+      "day": 14,
+      "published_sha256": "fe8c4c9737cd1412a0d73f709d9d5a976144d6377dd4225cd878b706a6ec2042",
+      "published_git_blob": "255e7e673a77ec78984a385cc5f79a2528a73999",
+      "baseline_git_blob": "6d84ee08763ae6273b50e77b3452798c513cbf2c",
+      "size_bytes": 675,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "README.md",
+      "owner": "ahsan",
+      "commit_sequence": 50,
+      "day": 14,
+      "published_sha256": "c9f2ce127da40f9fe3fd79242c0970efd4d30988a4e11da13e5acd385b03c312",
+      "published_git_blob": "52d6cdb9d556d3fbf37348a635b35efd21e62739",
+      "baseline_git_blob": "deff5ab9b7b855715f6a45b5db4416ec47136f2e",
+      "size_bytes": 5203,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "docs/README.md",
+      "owner": "ahsan",
+      "commit_sequence": 50,
+      "day": 14,
+      "published_sha256": "fe56417c0c960fb2790e399669fa5cd4f1c7f4aa9c8dd4164028b1ad0c4ac90c",
+      "published_git_blob": "64af7a18b6ae41885ea7ce565d65df82894166d0",
+      "baseline_git_blob": "c990763f0d648eef3ff3b73fb62c7e65200123c9",
+      "size_bytes": 1647,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "sql/README.md",
+      "owner": "ahsan",
+      "commit_sequence": 50,
+      "day": 14,
+      "published_sha256": "fe9035a4e98c251c750629e1c764f2259f192a4ec8941188f9277b99ec1adf45",
+      "published_git_blob": "2cce903de7c9c291bc0e8df2be949f283d848fe1",
+      "baseline_git_blob": "3d6f9f812a7eaa1c111c6c93175c0b3471c60baa",
+      "size_bytes": 2300,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "docs/step-03-alert-association/verification.md",
+      "owner": "mubbashir",
+      "commit_sequence": 1,
+      "day": 1,
+      "published_sha256": "2e57efd9e3691991b08ef3973d58a86736ff49179c3c18c8217f9b85f9778734",
+      "published_git_blob": "87b46f7954184d0f9db7cf1ab881c85e5723938c",
+      "baseline_git_blob": null,
+      "size_bytes": 1919,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "tests/test_association.py",
+      "owner": "mubbashir",
+      "commit_sequence": 2,
+      "day": 1,
+      "published_sha256": "551422e62fab1ae7d37159d259c970677231933d48e0535b6d59220ec33e5ffe",
+      "published_git_blob": "820727cf4c3a609f0bb8e7bbe833a34a77bd32ae",
+      "baseline_git_blob": null,
+      "size_bytes": 11343,
+      "source_snapshot_sha256": "cf19eb244803d4eb2569445e02d940c5899488d4dedee2d36d2e2a2bd9c9336d",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_association_policy.py",
+      "owner": "mubbashir",
+      "commit_sequence": 3,
+      "day": 1,
+      "published_sha256": "4a0553ee2b140a878ee0d63ef476c6f088b48381d7e77e881274e6f4f8a5a729",
+      "published_git_blob": "e9a37cf36ec660b6eab157a415b1cf36835fed27",
+      "baseline_git_blob": null,
+      "size_bytes": 2358,
+      "source_snapshot_sha256": "b8748d5f107bc4bffd5b8e25532b170ee499e690fe382e805e8cac2f02c13eaf",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_association_lineage.py",
+      "owner": "mubbashir",
+      "commit_sequence": 4,
+      "day": 1,
+      "published_sha256": "76c5372e2d81ea3f308d961b5618739872389f2c92060a103eb327046f84bec0",
+      "published_git_blob": "496e2eacb8df62f13c2ed6e471df771327837635",
+      "baseline_git_blob": null,
+      "size_bytes": 3606,
+      "source_snapshot_sha256": "38ea265f9fc5b1459b5a4ab3b9f27186a51a4fa8aa9edb3dd815c1ae889dd20d",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_association_network.py",
+      "owner": "mubbashir",
+      "commit_sequence": 5,
+      "day": 2,
+      "published_sha256": "41d82a8ddfda1bf9e46481da35b12f98f8c652605c2a2115fa3c36fc2cea8bcb",
+      "published_git_blob": "6fc176094d541a1605febbc5adace62ec1f20473",
+      "baseline_git_blob": null,
+      "size_bytes": 7031,
+      "source_snapshot_sha256": "b46926843f08964724f95b7ec13db61f8881d5d5a4a394924c81d98bc12d02c0",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_association_occurrences.py",
+      "owner": "mubbashir",
+      "commit_sequence": 6,
+      "day": 2,
+      "published_sha256": "48032d683bac8ef140947d54ee43415b2b6f2509fb338ea6d0e65318f8001c50",
+      "published_git_blob": "204376ceebbbe9104134aacd98cdcccefe0f7c3b",
+      "baseline_git_blob": null,
+      "size_bytes": 5959,
+      "source_snapshot_sha256": "abaa9e45b0f7deef6b98905ff8418cc13349395a9666dfbbb6687d6a53e1aecc",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_association_episodes.py",
+      "owner": "mubbashir",
+      "commit_sequence": 7,
+      "day": 2,
+      "published_sha256": "bfc9c056d0d0bcb3a31b171da7462192c1f774513292cb9b1506adbc4e95f77e",
+      "published_git_blob": "6a20ca3678fbbb313e607d5132f760f6f49be023",
+      "baseline_git_blob": null,
+      "size_bytes": 16165,
+      "source_snapshot_sha256": "bfc9c056d0d0bcb3a31b171da7462192c1f774513292cb9b1506adbc4e95f77e",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_association_v2.py",
+      "owner": "mubbashir",
+      "commit_sequence": 8,
+      "day": 2,
+      "published_sha256": "f009dde3e8ac3a0f2402e3c6ad9f013c6f7fa26f2b5c16777482a23a609f883f",
+      "published_git_blob": "e39b7868802d25640e67e67feaab739c9fc95dc1",
+      "baseline_git_blob": null,
+      "size_bytes": 5425,
+      "source_snapshot_sha256": "f009dde3e8ac3a0f2402e3c6ad9f013c6f7fa26f2b5c16777482a23a609f883f",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_ait_dataset.py",
+      "owner": "mubbashir",
+      "commit_sequence": 9,
+      "day": 3,
+      "published_sha256": "4c99600a223da5363f382d77e74b008de2371030aba85f9389344f0268f2175b",
+      "published_git_blob": "001b9b81e7f2164b6ff9b8475049de83c2fc3d99",
+      "baseline_git_blob": null,
+      "size_bytes": 3316,
+      "source_snapshot_sha256": "4c99600a223da5363f382d77e74b008de2371030aba85f9389344f0268f2175b",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "owner": "mubbashir",
+      "commit_sequence": 10,
+      "day": 3,
+      "published_sha256": "c61a2449d9427467d77c433ca948c7d7e7fccd739253fbd8c04c8f491893d3b0",
+      "published_git_blob": "528a60ad69869e3a54cbaa8c55a3ed4cc6dade42",
+      "baseline_git_blob": null,
+      "size_bytes": 1865,
+      "source_snapshot_sha256": "f50d4d03b2d3ece949ab156c080ad7b7002dbfbcc8cd87e9c452ff56b6f649cd",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/evaluate_association.py",
+      "owner": "mubbashir",
+      "commit_sequence": 11,
+      "day": 3,
+      "published_sha256": "afcd83d04013e28533623bcbceaaf411044ceb0c74ee36944b6f94cf8065ddf6",
+      "published_git_blob": "6691cd4a315e0d98c977b391da2e55eacf7b1956",
+      "baseline_git_blob": null,
+      "size_bytes": 9308,
+      "source_snapshot_sha256": "c3d46c5b917e822cf31f9eb3a4c7d691f311de5a8faa2d6ba620944f8b5ea26e",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_association_adversarial.py",
+      "owner": "mubbashir",
+      "commit_sequence": 12,
+      "day": 3,
+      "published_sha256": "e85ddf9b96131c163888d1f5145a52e5c5d41815b6e8be673ed3e4a5834a6670",
+      "published_git_blob": "98a4da7790c7d4b14cabb6c7ec981e049e283290",
+      "baseline_git_blob": null,
+      "size_bytes": 8947,
+      "source_snapshot_sha256": "903e6164dfa1a63c67ac8e8b65688de78cd7accf7c932133d0d2965e2acac36e",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_evidence_gaps.py",
+      "owner": "mubbashir",
+      "commit_sequence": 13,
+      "day": 4,
+      "published_sha256": "b2d677d33447b86eb89b44ad50ee6de51c2c1c3de32ca400ebabb3f05656e673",
+      "published_git_blob": "bc5559c639d45a638a5627d25408edc383098b01",
+      "baseline_git_blob": null,
+      "size_bytes": 2425,
+      "source_snapshot_sha256": "9f844bffe8edd3cc031fcc8084b27e74cad81d12c67a8ee5a5010ccd805e08cf",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_views.py",
+      "owner": "mubbashir",
+      "commit_sequence": 14,
+      "day": 4,
+      "published_sha256": "44fb5bcbddf8b2370c43dc9098da8bdb1b8f8e3e5e6dfc02b3e8a9ae76bce76b",
+      "published_git_blob": "1bc19efd94c24e5835241e941ace39ab2ebc6e86",
+      "baseline_git_blob": null,
+      "size_bytes": 6786,
+      "source_snapshot_sha256": "cec630539cf9307a7412f291bd582c4fa70eb60b6bb0eb0ea7f48b5632cdcc32",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_work.py",
+      "owner": "mubbashir",
+      "commit_sequence": 15,
+      "day": 4,
+      "published_sha256": "b1698dd4a45f9dae16a8fcc57335a6f05edfed0c08d2c21397b4ef962bf0fe04",
+      "published_git_blob": "88d03a279d219a8b0ec768326910ec720e61cc98",
+      "baseline_git_blob": null,
+      "size_bytes": 5657,
+      "source_snapshot_sha256": "ee4d532973a5100c7d73647b3b7e54bace761c1805cdcac70de8134c1b3a3a53",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_routing.py",
+      "owner": "mubbashir",
+      "commit_sequence": 16,
+      "day": 4,
+      "published_sha256": "afefd8d97ccd598761292d0fc926f74fc5577e85390933029992c68558097c9e",
+      "published_git_blob": "88ebff1b52762c556dc63f188cb170ef81eedbf3",
+      "baseline_git_blob": null,
+      "size_bytes": 12396,
+      "source_snapshot_sha256": "6e7a453cd63b8d04562ddb64625164b5240a0a531334b92489ec60dadb479560",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_conflicts.py",
+      "owner": "mubbashir",
+      "commit_sequence": 17,
+      "day": 5,
+      "published_sha256": "5b92f92b956d2f57997eadf8563d0d40808208610577c86ffe41090299ed8de0",
+      "published_git_blob": "ea6fb6d3d8e5b26b5a153b917a667eab8a688038",
+      "baseline_git_blob": null,
+      "size_bytes": 14244,
+      "source_snapshot_sha256": "29d320f320efc5f185dee8cb4993b66373f44e04811f3bdef4c6bbc32b26e4ee",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_worker.py",
+      "owner": "mubbashir",
+      "commit_sequence": 18,
+      "day": 5,
+      "published_sha256": "40353cea006ac2bc57f8c9263dd77bca07e70fc3a673d1d93933ff735efece15",
+      "published_git_blob": "60b15c87c2f38c3a5e1a799c71b92f87b6b49b1c",
+      "baseline_git_blob": null,
+      "size_bytes": 12772,
+      "source_snapshot_sha256": "7843a24c71a0a6618912d770dac451e2fd53ddd9fa1280488d34616e5a00c4f5",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_reassessment.py",
+      "owner": "mubbashir",
+      "commit_sequence": 19,
+      "day": 5,
+      "published_sha256": "ddcd1e1529d40ad3d38ebc83861d3f0c87418ce7cfc2b773101b772d3502d3ef",
+      "published_git_blob": "18e6730f9851c2edf2908de9efa67bfdfe0ae077",
+      "baseline_git_blob": null,
+      "size_bytes": 11839,
+      "source_snapshot_sha256": "e358df88ed654469257c9fb3e9664f1031fd60637ef3a0e4f399d84780203259",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_manager_reassessment_episodes.py",
+      "owner": "mubbashir",
+      "commit_sequence": 20,
+      "day": 6,
+      "published_sha256": "77803980e9af4f1dbb0bf220ae406779327dff7b067d613905f5c5874e589951",
+      "published_git_blob": "f9201e55d0eb791cd13bb13b240cdac25a661769",
+      "baseline_git_blob": null,
+      "size_bytes": 4072,
+      "source_snapshot_sha256": "77803980e9af4f1dbb0bf220ae406779327dff7b067d613905f5c5874e589951",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_recovery.py",
+      "owner": "mubbashir",
+      "commit_sequence": 21,
+      "day": 6,
+      "published_sha256": "e9597e53f4a90f09fb8e665354c7d6b7ac285e34eca341254958b5ac21565b0b",
+      "published_git_blob": "2cccb2062e53a4fcf8cef8a6148a78883e25fe79",
+      "baseline_git_blob": null,
+      "size_bytes": 10860,
+      "source_snapshot_sha256": "05cab5e571958145c72ee7d778913b8a69fbd79624eb2abb0f976fe7012ce246",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_restart.py",
+      "owner": "mubbashir",
+      "commit_sequence": 22,
+      "day": 6,
+      "published_sha256": "bcdce581325dc433806e70f06c18f8f5512cd12e877abd1b719538e2d0c99940",
+      "published_git_blob": "bfd3192ac1eadef03e88ff7fc1b4fb71701b8e43",
+      "baseline_git_blob": null,
+      "size_bytes": 9909,
+      "source_snapshot_sha256": "b3dc4f322c1c3b707f304e2dd18cebf09ed995b8834b7fa59fd88c3c75d7c591",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_concurrency.py",
+      "owner": "mubbashir",
+      "commit_sequence": 23,
+      "day": 7,
+      "published_sha256": "53ce0766ecad3db62f21c94270b465d10e0f5564f10c00761bf89185da65b870",
+      "published_git_blob": "7c1f55e87a9bd41a995259c5273141726a420a2c",
+      "baseline_git_blob": null,
+      "size_bytes": 9204,
+      "source_snapshot_sha256": "d4ce09dd29a3967615590a17bf6360627210224d553a28628715c28e132d17d9",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_scheduling.py",
+      "owner": "mubbashir",
+      "commit_sequence": 24,
+      "day": 7,
+      "published_sha256": "5869c51f11af06009b0f9250a50c396b2392adaa295bbb0de2037655952ae26b",
+      "published_git_blob": "a78e5816dd111a355d31b2b24539fde8700c0f36",
+      "baseline_git_blob": null,
+      "size_bytes": 11031,
+      "source_snapshot_sha256": "5869c51f11af06009b0f9250a50c396b2392adaa295bbb0de2037655952ae26b",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_classification.py",
+      "owner": "mubbashir",
+      "commit_sequence": 25,
+      "day": 7,
+      "published_sha256": "5260fa615e2f426c7ab2ced1cb481ba0dbb4d494a2f9430eda9fe5a994d1fd9a",
+      "published_git_blob": "2dd3e4f5bfd708eecd975b4c45017e9d16d1b1e1",
+      "baseline_git_blob": null,
+      "size_bytes": 6071,
+      "source_snapshot_sha256": "d401adc424928c0b1ed779822156cf858a8fde281f0a22a6a2c5312516e09899",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_classification_capture.py",
+      "owner": "mubbashir",
+      "commit_sequence": 26,
+      "day": 8,
+      "published_sha256": "d06c5b2fedc71c908433975bc6e21b408d4d2cac319c2917d0622e525fc43066",
+      "published_git_blob": "7292b4b8df96b36476d9a054042968c60df5999b",
+      "baseline_git_blob": null,
+      "size_bytes": 5036,
+      "source_snapshot_sha256": "cb6b2a5f9a0a5c8449860a858512d19d74d93ec3d83ae6d8763ca604496a729a",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_alert_scheduling.py",
+      "owner": "mubbashir",
+      "commit_sequence": 27,
+      "day": 8,
+      "published_sha256": "f05a7677af31a691a4858c4993bbf0a715ca96ca00cf508c6bfae0c7a0011e22",
+      "published_git_blob": "1bd201fdecad68f0f3f716ed69a0a4af8d0bf93a",
+      "baseline_git_blob": null,
+      "size_bytes": 10756,
+      "source_snapshot_sha256": "c58745e5e98d316008cdbe9001c8a0dcc701c19b8a862c888341a39f4605e4d7",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_fair_reliability.py",
+      "owner": "mubbashir",
+      "commit_sequence": 28,
+      "day": 8,
+      "published_sha256": "904485ab7009cf33615206529fdaa33a82240b866a0b786c5813509510888e1b",
+      "published_git_blob": "b5d933c48fe057d35429f99847ecbb3f96caff97",
+      "baseline_git_blob": null,
+      "size_bytes": 4987,
+      "source_snapshot_sha256": "e17de52d8e9617d73f6014a618162cd47b142b57e5272a4f6ce4761f1daca95b",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_alert_reliability.py",
+      "owner": "mubbashir",
+      "commit_sequence": 29,
+      "day": 8,
+      "published_sha256": "4376a83ffb9ca68b06eddc9bef451809cc8b121d4bc83d828b81853f1487501f",
+      "published_git_blob": "b69868ff135b95d6738e00417d11a2632d0bc427",
+      "baseline_git_blob": null,
+      "size_bytes": 6378,
+      "source_snapshot_sha256": "086e4da502e9b0801f51932e048fe87ebba500fdb566a4d03c5fad35f3aaf824",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_recent_reliability.py",
+      "owner": "mubbashir",
+      "commit_sequence": 30,
+      "day": 9,
+      "published_sha256": "ffb0285250f8e027f0bebd49a4d459d1627c67de618aedac70d2c8e47a35191e",
+      "published_git_blob": "dc5fc9c825a3d47bed8be2b5f1c5cc85e68947cd",
+      "baseline_git_blob": null,
+      "size_bytes": 6312,
+      "source_snapshot_sha256": "42d7fe01f5ca5c3861186a4a50e94cc415d5c06e97a8bda5217d048213a07a72",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/backfill_manager_classification.py",
+      "owner": "mubbashir",
+      "commit_sequence": 31,
+      "day": 9,
+      "published_sha256": "e48475c8c2dd4941a79c7e8cee74bb30e22dec347b607d9409390b3a307f93e5",
+      "published_git_blob": "5ab4f624f3e0b0f828f87cbac90e0bd41ce6ffef",
+      "baseline_git_blob": null,
+      "size_bytes": 4554,
+      "source_snapshot_sha256": "b621daef5af68fdbdced1fcb6279ee2ed7ea2d8c5b653c6828a70ea2dc358856",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_occurrences.py",
+      "owner": "mubbashir",
+      "commit_sequence": 32,
+      "day": 9,
+      "published_sha256": "176a3f5bb568a3bdc5d87b54a11a4bb479354336399d1278772a93f85643c5c0",
+      "published_git_blob": "92b8ad5fedef08de63a24ad31ca22fef6679434f",
+      "baseline_git_blob": null,
+      "size_bytes": 10744,
+      "source_snapshot_sha256": "f4f501d7c05d10eaebd9f72807cb5432ef388f3e5693b93ae62974ab1116e81d",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_association_rules.py",
+      "owner": "mubbashir",
+      "commit_sequence": 33,
+      "day": 9,
+      "published_sha256": "7cae3fc30d1a869478329f7934c59ae4544a3167eb465b0475dd3593f4a377c7",
+      "published_git_blob": "c18141b7a9d4f71d3d636fb80db2740c3b78c3eb",
+      "baseline_git_blob": null,
+      "size_bytes": 11385,
+      "source_snapshot_sha256": "5954afdf158900754350cd08ecb5ed33b1e02ff965824c855281b0b60b8d9755",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_closure.py",
+      "owner": "mubbashir",
+      "commit_sequence": 34,
+      "day": 10,
+      "published_sha256": "50d35b5918cff0a46855ccd6463c1a4fe9de7bbfd93a6c51eeb4c2883bc75cfe",
+      "published_git_blob": "3311bf933ca69ae1cf91cf41265b1c9bc6d95c08",
+      "baseline_git_blob": null,
+      "size_bytes": 10444,
+      "source_snapshot_sha256": "28337a21ea65c06cd9f284a2ddc216f2e198643ac5d1ea0b0a0b923f1ba5dbb4",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_reactivation.py",
+      "owner": "mubbashir",
+      "commit_sequence": 35,
+      "day": 10,
+      "published_sha256": "fd7731e2eb2a4fad42323168c3d3630a6dee8b92bc45de66b8c36e83a1c297e4",
+      "published_git_blob": "67a3a2215af6443632c6049d9696b52de4e5d101",
+      "baseline_git_blob": null,
+      "size_bytes": 11376,
+      "source_snapshot_sha256": "6d09a22b8fa40211255072e91bba2e91d68e8ae14627ef5d1a13b40c58aef53c",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_closed_association.py",
+      "owner": "mubbashir",
+      "commit_sequence": 36,
+      "day": 10,
+      "published_sha256": "25cb0e8fdacd6ea821ccac3c67c0f6c325d9ea605d157f0e669b151c3e427a6a",
+      "published_git_blob": "629898a5cc63388693f874f33d92894b2dd9f958",
+      "baseline_git_blob": null,
+      "size_bytes": 8741,
+      "source_snapshot_sha256": "dd7f75b3cf4bc4625a9554fcdff2405afdbe6ee0263f230022e35b5bfe96ed10",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_closed_case_boundaries.py",
+      "owner": "mubbashir",
+      "commit_sequence": 37,
+      "day": 10,
+      "published_sha256": "dfb94651f2ebab99ac8b75c03e3a270cca393f1bf4e943ae8eed3cdd74575652",
+      "published_git_blob": "2234613b6a2149ca9887d7192932dd302f9b011d",
+      "baseline_git_blob": null,
+      "size_bytes": 8632,
+      "source_snapshot_sha256": "ec86d85befe4da4fa5e16c7a4410792e54a86509b900854f988bb6d8087cb7a5",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_lifecycle_handoff.py",
+      "owner": "mubbashir",
+      "commit_sequence": 38,
+      "day": 11,
+      "published_sha256": "30f06971c458c9708a0478d4b2a5cf3012eb812e93bbc7f0c829c9ff29fdbc6f",
+      "published_git_blob": "0202efc9ed39856125f96db540e950e965d160a3",
+      "baseline_git_blob": null,
+      "size_bytes": 6814,
+      "source_snapshot_sha256": "31e3d2c4f43578995b6a229e968f2c98d93c5029a0126c5b1b8dce5e10cdb356",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_lifecycle_reliability.py",
+      "owner": "mubbashir",
+      "commit_sequence": 39,
+      "day": 11,
+      "published_sha256": "18fc68e2930b1c423f36abd06184c7854deefe54c7a9d90c7572e6d6727e10db",
+      "published_git_blob": "a8000f96e5d28cfc7abab35ec181e2fe3c42a626",
+      "baseline_git_blob": null,
+      "size_bytes": 11242,
+      "source_snapshot_sha256": "5668738578f0a3aa1f5b4984697ba543637aa4c2abc4b4e019389794935aa8cd",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tests/test_case_activity.py",
+      "owner": "mubbashir",
+      "commit_sequence": 40,
+      "day": 11,
+      "published_sha256": "bdec72c96533f82c1fe2cd5e8a24c9ed286d66d377266699fdf16aaf1f7acb41",
+      "published_git_blob": "650c4aacee5b14de8a277b9dd3962fde46e3390d",
+      "baseline_git_blob": null,
+      "size_bytes": 2944,
+      "source_snapshot_sha256": "bdec72c96533f82c1fe2cd5e8a24c9ed286d66d377266699fdf16aaf1f7acb41",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/manager_runtime.py",
+      "owner": "mubbashir",
+      "commit_sequence": 41,
+      "day": 11,
+      "published_sha256": "af4e72835163d3b6dc29ba5a19401b7c3d8f348e295ddd9d96926e2a361d9835",
+      "published_git_blob": "2694fdf4e59bb1615c82e833b2326a69cc56ec81",
+      "baseline_git_blob": null,
+      "size_bytes": 7011,
+      "source_snapshot_sha256": "e46f43e7e328ec51605ff241fd230bb5ea7757ffe3b0f426da27f95a62b382a9",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/run_manager.py",
+      "owner": "mubbashir",
+      "commit_sequence": 42,
+      "day": 12,
+      "published_sha256": "3522b34858b90cf479e1a10770d11e5c60330c096251c16ddf2216eb010663a1",
+      "published_git_blob": "fa9769e09e137f36ea9c9760bdf6a20a062a121b",
+      "baseline_git_blob": null,
+      "size_bytes": 10089,
+      "source_snapshot_sha256": "3522b34858b90cf479e1a10770d11e5c60330c096251c16ddf2216eb010663a1",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/start_manager.py",
+      "owner": "mubbashir",
+      "commit_sequence": 43,
+      "day": 12,
+      "published_sha256": "544db426ed24d8c57a9356bfff747ef4aa3bedc3433e79f8358dc87c5cac8bf0",
+      "published_git_blob": "df9ec81aac9c523527e2b3ceb2db89be51cd98a9",
+      "baseline_git_blob": null,
+      "size_bytes": 1485,
+      "source_snapshot_sha256": "a11c285d27852bd7c42966dadbd58f543f6a486cc511b51589f2062dc770ea93",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/case_activity.py",
+      "owner": "mubbashir",
+      "commit_sequence": 44,
+      "day": 12,
+      "published_sha256": "6a866d60d92e4363202399ff3185883cef4d94ee545bc865bc7f4c0d44ec88d8",
+      "published_git_blob": "1a7cec6cc08ff714c297879d6746fe9f014abe0e",
+      "baseline_git_blob": null,
+      "size_bytes": 1210,
+      "source_snapshot_sha256": "6a866d60d92e4363202399ff3185883cef4d94ee545bc865bc7f4c0d44ec88d8",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/inspect_storage_update.py",
+      "owner": "mubbashir",
+      "commit_sequence": 45,
+      "day": 13,
+      "published_sha256": "0c328b07a5c439e92150f7a2358f4997bff70d7d8721c5bc355fbbd0e6664826",
+      "published_git_blob": "450d21d650ec9d0c4360144741c3b5e890cb746a",
+      "baseline_git_blob": null,
+      "size_bytes": 4840,
+      "source_snapshot_sha256": "0c328b07a5c439e92150f7a2358f4997bff70d7d8721c5bc355fbbd0e6664826",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_handoff.py",
+      "owner": "mubbashir",
+      "commit_sequence": 46,
+      "day": 13,
+      "published_sha256": "e600823119243bfc04b1a047ee8ededc2ed1bba79c6c94840137f5a1d5838fd2",
+      "published_git_blob": "af179a71dfec21f008a7aff8ff7106c0fb242769",
+      "baseline_git_blob": null,
+      "size_bytes": 9492,
+      "source_snapshot_sha256": "88142a1dadc88c37900675693ab06b4cf2dcad43dcfad6629542d3f9ffba300d",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "tools/check_manager_gaps.py",
+      "owner": "mubbashir",
+      "commit_sequence": 47,
+      "day": 13,
+      "published_sha256": "ed0837644893c8708b4c0628379fd063b8f3439cda132c27f657380504cd4670",
+      "published_git_blob": "dc5e3724dc29ca327b56e76a550bdd8a3c1a8aea",
+      "baseline_git_blob": null,
+      "size_bytes": 10434,
+      "source_snapshot_sha256": "14e1f8e913fbc1e05bd2fa9b514f3fe4ced469c86a79e48a3482fde343e27dae",
+      "origin": "installed source snapshot"
+    },
+    {
+      "path": "docs/step-04-persistent-manager/verification.md",
+      "owner": "mubbashir",
+      "commit_sequence": 48,
+      "day": 14,
+      "published_sha256": "bef7f8d3562352fda6a688fad4989dfcb3020be4cc8a4560718b99f97859c918",
+      "published_git_blob": "4bed48f83dc95d1bc2439744ac462fb32d960172",
+      "baseline_git_blob": null,
+      "size_bytes": 2408,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "docs/step-04-persistent-manager/migrations.md",
+      "owner": "mubbashir",
+      "commit_sequence": 49,
+      "day": 14,
+      "published_sha256": "2b6cae498f7536420426cb5d47cacf7f29be9efcca4fe30df890e464c50f29c3",
+      "published_git_blob": "908f51bde1e3bf5e7fe7ab7d163c4d9ea1b89551",
+      "baseline_git_blob": null,
+      "size_bytes": 2019,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    },
+    {
+      "path": "docs/step-04-persistent-manager/handoff.md",
+      "owner": "mubbashir",
+      "commit_sequence": 50,
+      "day": 14,
+      "published_sha256": "543b0a53018121ebe6ca033213ddc8655f18dfd29bf533ca39e48fbadbbae362",
+      "published_git_blob": "bb417e49be186793dc9189174583555f8d999983",
+      "baseline_git_blob": null,
+      "size_bytes": 2345,
+      "source_snapshot_sha256": null,
+      "origin": "new documentation/configuration"
+    }
+  ],
+  "baseline_files": [
+    {
+      "path": ".gitignore",
+      "git_blob": "6d84ee08763ae6273b50e77b3452798c513cbf2c",
+      "size_bytes": 579
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "git_blob": "cb57e2e3072221a8e5fa0958d66bfcc27d06bc2d",
+      "size_bytes": 1771
+    },
+    {
+      "path": "README.md",
+      "git_blob": "deff5ab9b7b855715f6a45b5db4416ec47136f2e",
+      "size_bytes": 4356
+    },
+    {
+      "path": "config/README.md",
+      "git_blob": "6f972604d68c3f6f54ab49dbd297765dea2fc2e9",
+      "size_bytes": 917
+    },
+    {
+      "path": "config/identity_mappings.json",
+      "git_blob": "171cf90a1027ae8e1acee981f183a34d8cbdd29b",
+      "size_bytes": 44
+    },
+    {
+      "path": "config/suricata/fyp-local.rules",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0
+    },
+    {
+      "path": "config/suricata/fyp-test.rules",
+      "git_blob": "7c367430b447c552d7787694f15b959c0ef1a45d",
+      "size_bytes": 249
+    },
+    {
+      "path": "config/suricata/suricata-step1.example.yaml",
+      "git_blob": "692300cca943551fffcb6992e1b88f39f048d533",
+      "size_bytes": 96558
+    },
+    {
+      "path": "config/user_mappings.json",
+      "git_blob": "6c2b983a453f7527a7a286b4c04ee8841b1217f5",
+      "size_bytes": 39
+    },
+    {
+      "path": "config/wazuh/ossec-collection-example.xml",
+      "git_blob": "84f962cdafef1885f4404008fdbee8dd27791590",
+      "size_bytes": 338
+    },
+    {
+      "path": "config/windows/FYP-Suricata-LogMaintenance.example.xml",
+      "git_blob": "8bac62a70bf2ee1d989e6c41e7f347d35d262a61",
+      "size_bytes": 1462
+    },
+    {
+      "path": "docs/README.md",
+      "git_blob": "c990763f0d648eef3ff3b73fb62c7e65200123c9",
+      "size_bytes": 1064
+    },
+    {
+      "path": "docs/architecture/detailed-architecture.png",
+      "git_blob": "74984a49530f7ca25a1a7eeb6ff0b4ae8e09b4da",
+      "size_bytes": 1842569
+    },
+    {
+      "path": "docs/proposal/FYP_Final_Proposal.pdf",
+      "git_blob": "168f4badb8d74a3ed7f745f24c861c7c7b635a4d",
+      "size_bytes": 497586
+    },
+    {
+      "path": "docs/step-01-telemetry/configuration.md",
+      "git_blob": "c447c26a7f6d59042dd6c8d44cf1427c0a0dfdb0",
+      "size_bytes": 5976
+    },
+    {
+      "path": "docs/step-01-telemetry/log-lifecycle.md",
+      "git_blob": "9fba3e8cd1186b2e9128c5047607a2a9d086e43f",
+      "size_bytes": 3492
+    },
+    {
+      "path": "docs/step-01-telemetry/milestone-a.md",
+      "git_blob": "4043e19c5f0c5b006fcc54d5e3e96023023f6d8a",
+      "size_bytes": 2110
+    },
+    {
+      "path": "docs/step-01-telemetry/milestone-b.md",
+      "git_blob": "639bc39a9f30a592c513ea60407261a5b059b823",
+      "size_bytes": 3060
+    },
+    {
+      "path": "docs/step-01-telemetry/operations.md",
+      "git_blob": "5f2f9bb924bd0d8b2c2c200924dddd99c4407957",
+      "size_bytes": 6061
+    },
+    {
+      "path": "docs/step-01-telemetry/validation.md",
+      "git_blob": "aa921c606ffb97be9c827d7e062435ca288f6475",
+      "size_bytes": 5098
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/README.md",
+      "git_blob": "58dac94963e5a96c196af4a864d380031f051379",
+      "size_bytes": 1701
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/normalization.md",
+      "git_blob": "e0a75ed63a09614e07816fb9b741035fa360d011",
+      "size_bytes": 1598
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/part-1-handoff.md",
+      "git_blob": "374c7890a34b60a7e4c59a3fc52714bce74050af",
+      "size_bytes": 500
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/results/normalization.json",
+      "git_blob": "27fa4441fc341efa9625ffed35f524bacd4b864c",
+      "size_bytes": 2599
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/results/unit-tests.txt",
+      "git_blob": "13e1ed395ac60682bad425b27352640bddf3604b",
+      "size_bytes": 15716
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/source-provenance.json",
+      "git_blob": "041504cdb684af1813f029c50aad79af657c1050",
+      "size_bytes": 17570
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/storage-and-collectors.md",
+      "git_blob": "84dbd48af69fc429e4b1e21025a49afd9d09d0d0",
+      "size_bytes": 2316
+    },
+    {
+      "path": "docs/step-02-ingestion-normalization/verification.md",
+      "git_blob": "dd98bbcf0477383b8a4525ad98a2f6c0cbb05d69",
+      "size_bytes": 2377
+    },
+    {
+      "path": "requirements.txt",
+      "git_blob": "aa0ab28ba13f6f0f744f6dfd19dc5d69b8a56331",
+      "size_bytes": 23
+    },
+    {
+      "path": "scripts/windows/Suricata-LogMaintenance.ps1",
+      "git_blob": "c146bec5ee917df528d7774d52c641615d9e1b36",
+      "size_bytes": 1292
+    },
+    {
+      "path": "sql/001_ingestion_records.sql",
+      "git_blob": "43a4e06f150c63656717af7d97fd10e9818a7222",
+      "size_bytes": 1258
+    },
+    {
+      "path": "sql/002_snapshot_checkpoints.sql",
+      "git_blob": "9068ef5ee97e168e712b6e456310a7ada391e07b",
+      "size_bytes": 2430
+    },
+    {
+      "path": "sql/003_live_files.sql",
+      "git_blob": "acf4cf6f5deda11b7d4aa9592b5295bb7ee7c298",
+      "size_bytes": 2957
+    },
+    {
+      "path": "sql/004_preserve_json_escapes.sql",
+      "git_blob": "de9e041c221a023bb9cb74faa5968149c256e313",
+      "size_bytes": 647
+    },
+    {
+      "path": "sql/005_file_generation_events.sql",
+      "git_blob": "ac8c51c70c33584f4dda7e4c668453cb0ceb1577",
+      "size_bytes": 1009
+    },
+    {
+      "path": "sql/006_wazuh_archive_path.sql",
+      "git_blob": "6618c0450a208c934bac2e0f72d5c30896a39c7d",
+      "size_bytes": 184
+    },
+    {
+      "path": "sql/007_sysmon_checkpoints.sql",
+      "git_blob": "29a393d75d5cdc2b8a891d591f683a082b271e47",
+      "size_bytes": 3876
+    },
+    {
+      "path": "sql/README.md",
+      "git_blob": "3d6f9f812a7eaa1c111c6c93175c0b3471c60baa",
+      "size_bytes": 1515
+    },
+    {
+      "path": "src/spine/__init__.py",
+      "git_blob": "e0b4d1df3bc1c4caeaef0d04183edf728375e391",
+      "size_bytes": 40
+    },
+    {
+      "path": "src/spine/authentication.py",
+      "git_blob": "ddd7778eb3675b917888b20fb9d535b5c40a01b9",
+      "size_bytes": 3527
+    },
+    {
+      "path": "src/spine/batch.py",
+      "git_blob": "020015e2e04cafffdb0d0ff25681a6c28d80a9f6",
+      "size_bytes": 6352
+    },
+    {
+      "path": "src/spine/database.py",
+      "git_blob": "f952d7e03845716bd3f840b4423f1b632e250aca",
+      "size_bytes": 809
+    },
+    {
+      "path": "src/spine/dns.py",
+      "git_blob": "593943c664866b3a9e74e013a56313114bd89d38",
+      "size_bytes": 4767
+    },
+    {
+      "path": "src/spine/entities.py",
+      "git_blob": "6fbe7a573d840f4edadea9d257fc9f9e93afc0c3",
+      "size_bytes": 6340
+    },
+    {
+      "path": "src/spine/envelope.py",
+      "git_blob": "1772297caa2c8e528635738867891a99ceed1d83",
+      "size_bytes": 2786
+    },
+    {
+      "path": "src/spine/eve.py",
+      "git_blob": "be617a7ddb7db9da02bbd3f66d01eb3115b9ec9c",
+      "size_bytes": 1756
+    },
+    {
+      "path": "src/spine/eve_retention_status.py",
+      "git_blob": "863b4af42ebfc046aaba549d794332f6c660d807",
+      "size_bytes": 2049
+    },
+    {
+      "path": "src/spine/file_recovery.py",
+      "git_blob": "67595be21c7128fba75e65e98342be5ab10e265f",
+      "size_bytes": 7952
+    },
+    {
+      "path": "src/spine/identity.py",
+      "git_blob": "dae34512abcf5f8025454fa2dd073b0a7a3b20c1",
+      "size_bytes": 4482
+    },
+    {
+      "path": "src/spine/ingestion_accounting.py",
+      "git_blob": "948ce7aa122db4703fd308379277621cebba36a3",
+      "size_bytes": 5214
+    },
+    {
+      "path": "src/spine/live_eve.py",
+      "git_blob": "2e7c57ea3d46aafa5250a1d3769180d7f1839f26",
+      "size_bytes": 11347
+    },
+    {
+      "path": "src/spine/live_lines.py",
+      "git_blob": "2428219282506eff791d7697bebc8908adeb52d7",
+      "size_bytes": 1276
+    },
+    {
+      "path": "src/spine/live_sysmon.py",
+      "git_blob": "a76fbfef4d2459315f487da897c57e39b9ef0e74",
+      "size_bytes": 8377
+    },
+    {
+      "path": "src/spine/live_wazuh.py",
+      "git_blob": "a5e7eae754d770ca2ed5eec9a8e5d4037bdc5fbf",
+      "size_bytes": 10943
+    },
+    {
+      "path": "src/spine/mitre.py",
+      "git_blob": "c139cefc2485de766fe24f65fbdfe24880f83b43",
+      "size_bytes": 2278
+    },
+    {
+      "path": "src/spine/pipeline.py",
+      "git_blob": "ba92e29bf464f5f3fa28b14a950735328537dd56",
+      "size_bytes": 2074
+    },
+    {
+      "path": "src/spine/preview.py",
+      "git_blob": "99a03340eccee484da17feb688d3606edeecc203",
+      "size_bytes": 3480
+    },
+    {
+      "path": "src/spine/priority.py",
+      "git_blob": "b34f6346d381f54408e402f2d98c06bea0f744c4",
+      "size_bytes": 1301
+    },
+    {
+      "path": "src/spine/remote_wazuh.py",
+      "git_blob": "e212612d2f9177a425cf97d84af5730fdbed639e",
+      "size_bytes": 21161
+    },
+    {
+      "path": "src/spine/service.py",
+      "git_blob": "f38c9e7c9bcabb1df21ac83b4ccc484ad42cf341",
+      "size_bytes": 717
+    },
+    {
+      "path": "src/spine/snapshot.py",
+      "git_blob": "e17288849226a528b561ca056dbe485f8f49744f",
+      "size_bytes": 8483
+    },
+    {
+      "path": "src/spine/storage.py",
+      "git_blob": "f740443c17ba241225de6f0522f9bfb3db2b9c45",
+      "size_bytes": 10427
+    },
+    {
+      "path": "src/spine/suricata.py",
+      "git_blob": "72e5a9b0cd0b3137e4a81deac266fc2d70d376bf",
+      "size_bytes": 4144
+    },
+    {
+      "path": "src/spine/syscheck.py",
+      "git_blob": "3cecdbbd88c0e890193339d1f200b71b8df3aa24",
+      "size_bytes": 3116
+    },
+    {
+      "path": "src/spine/sysmon_errors.py",
+      "git_blob": "9c88bc4ef40450e68f3111eae87985c87ed03ff2",
+      "size_bytes": 1075
+    },
+    {
+      "path": "src/spine/sysmon_recovery.py",
+      "git_blob": "ee5dff4aaf0698d07baf65849f9c5f07247393b8",
+      "size_bytes": 6337
+    },
+    {
+      "path": "src/spine/sysmon_transport.py",
+      "git_blob": "5e8e46f4e3ae4103f54390e1746cdad712dcdb31",
+      "size_bytes": 8013
+    },
+    {
+      "path": "src/spine/sysmon_xml.py",
+      "git_blob": "d03ce5004957a61a161c1352c23f36570fb4e660",
+      "size_bytes": 6935
+    },
+    {
+      "path": "src/spine/timestamps.py",
+      "git_blob": "bf27467c476ad23bf0b2757400af0bd0abc49a24",
+      "size_bytes": 2634
+    },
+    {
+      "path": "src/spine/user_identity.py",
+      "git_blob": "d99ff644ffe5657f6669fb1ae32398b23eb5061b",
+      "size_bytes": 7119
+    },
+    {
+      "path": "src/spine/wazuh.py",
+      "git_blob": "e264f655baa56a1d4d2a7cf5c82de5228cc55dc6",
+      "size_bytes": 4750
+    },
+    {
+      "path": "src/spine/wazuh_handoff.py",
+      "git_blob": "07e7a3871507c76e9ebe25ed77222e7d571a231e",
+      "size_bytes": 12943
+    },
+    {
+      "path": "src/spine/wazuh_recovery.py",
+      "git_blob": "6a3e5f3843eae9d6a0c86870058a3083627e1fdd",
+      "size_bytes": 18114
+    },
+    {
+      "path": "src/spine/windows.py",
+      "git_blob": "b310753b92608b10f7b69b784a5126a67b91a238",
+      "size_bytes": 9546
+    },
+    {
+      "path": "tests/fixtures/suricata/synthetic_alert.json",
+      "git_blob": "ebb5d5d9090c44fc83c5ef3655b5c481c12f89e4",
+      "size_bytes": 839
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/01_powershell.wazuh-alerts.jsonl",
+      "git_blob": "dff64a9d61a79243454764eb432ebbf7536e213e",
+      "size_bytes": 4998
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/02_login_sequence.wazuh-alerts.jsonl",
+      "git_blob": "70805cc3dc96cd035bb855741f376c666827b891",
+      "size_bytes": 8307
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/03_service.wazuh-alerts.jsonl",
+      "git_blob": "5c4f3d8b2fe5712c4709a332ccea2e52bc4e031b",
+      "size_bytes": 3617
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/04_dns.eve.jsonl",
+      "git_blob": "f48e98cd3daf17e0e52e96f63a3f1cdf69b09255",
+      "size_bytes": 6736
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/04_dns.wazuh-alerts.jsonl",
+      "git_blob": "91c4f949d58823d100c1635f206f79eac67aff27",
+      "size_bytes": 4911
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/all-scenarios.wazuh-alerts.jsonl",
+      "git_blob": "89500ec1ddfa471d962cd790ae9a41743f738628",
+      "size_bytes": 21833
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/ps-network-xml.xml",
+      "git_blob": "73df5a23e034f2df1c49fc2528412bfcb67d871e",
+      "size_bytes": 834
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/fixtures/ps-source-xml.xml",
+      "git_blob": "bfddfd0937d895270be64736bcda387960749cef",
+      "size_bytes": 1005
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/ground-truth.json",
+      "git_blob": "8ea6764de1d8cb4369a440988fac32ccb447aa1c",
+      "size_bytes": 24552
+    },
+    {
+      "path": "tests/fixtures/synthetic_v1/manifest.json",
+      "git_blob": "092caa01f78bbe95dc788faa3dd0c54c52f88906",
+      "size_bytes": 1117
+    },
+    {
+      "path": "tests/test_authentication.py",
+      "git_blob": "990c9ebd44d18223ff1e37e430fcb99f885ce3b2",
+      "size_bytes": 3144
+    },
+    {
+      "path": "tests/test_batch.py",
+      "git_blob": "14bf81a40a560ee1d0ff6167fc610b8b3c3624ec",
+      "size_bytes": 3351
+    },
+    {
+      "path": "tests/test_dns.py",
+      "git_blob": "d9c6fdd92b3fea2bb26ff7003b3fc630f09fd44e",
+      "size_bytes": 3067
+    },
+    {
+      "path": "tests/test_entities.py",
+      "git_blob": "a7cb8c5ac480029638df94f9e9592716d206a87f",
+      "size_bytes": 3425
+    },
+    {
+      "path": "tests/test_envelope.py",
+      "git_blob": "1cbe9ef693e736a1b648a9256519d7dc30936ced",
+      "size_bytes": 2257
+    },
+    {
+      "path": "tests/test_eve.py",
+      "git_blob": "d86b7fd70b4aaa5eeb76a6891bb7582a2aa0bc04",
+      "size_bytes": 3081
+    },
+    {
+      "path": "tests/test_identity.py",
+      "git_blob": "9ab604c23c1995949dd040d9be391bb67ac3f7e6",
+      "size_bytes": 3845
+    },
+    {
+      "path": "tests/test_live_lines.py",
+      "git_blob": "44ff7712868f7fb6a8a4dfb29630cc35c4866a76",
+      "size_bytes": 1830
+    },
+    {
+      "path": "tests/test_mitre.py",
+      "git_blob": "f5d1b81b137fb8d8d4b7cae9d0590113198633c9",
+      "size_bytes": 3758
+    },
+    {
+      "path": "tests/test_priority.py",
+      "git_blob": "ed791ec08c746886cae936ba2312506cb7b71d39",
+      "size_bytes": 1313
+    },
+    {
+      "path": "tests/test_service.py",
+      "git_blob": "6288e45e6cb1c137027b1d248947e661fd1db30b",
+      "size_bytes": 2835
+    },
+    {
+      "path": "tests/test_step2_normalization.py",
+      "git_blob": "a56de0c999a244cb0d13372e9ff84cc074ee0964",
+      "size_bytes": 15221
+    },
+    {
+      "path": "tests/test_suricata.py",
+      "git_blob": "6d5ec88e10054a92f28a6433826dfc8b0a8d2f44",
+      "size_bytes": 2354
+    },
+    {
+      "path": "tests/test_syscheck.py",
+      "git_blob": "371daf7c429b5e6b3213fb46a3d0cc0768df98c3",
+      "size_bytes": 2667
+    },
+    {
+      "path": "tests/test_sysmon_xml.py",
+      "git_blob": "cdd1b2ca27bb1bfd9fcfa499a4ea89ce907fdb49",
+      "size_bytes": 4392
+    },
+    {
+      "path": "tests/test_timestamps.py",
+      "git_blob": "fb2db9eb2b960711a0864e4727aafe51222e5fc7",
+      "size_bytes": 2253
+    },
+    {
+      "path": "tests/test_user_identity.py",
+      "git_blob": "d799746e55c91990ef69034c1b6d2fb2eb00ef61",
+      "size_bytes": 4712
+    },
+    {
+      "path": "tests/test_wazuh.py",
+      "git_blob": "b7ed5ba67a93304ef62cbe642af06fdb516abcef",
+      "size_bytes": 3084
+    },
+    {
+      "path": "tests/test_wazuh_maintenance.py",
+      "git_blob": "8c080eb37fdcd41a678d86daafab81c4fd289e8b",
+      "size_bytes": 7059
+    },
+    {
+      "path": "tests/test_wazuh_rotation.py",
+      "git_blob": "0e1da880bb5b2851fa227d3954bd4499027f2047",
+      "size_bytes": 3275
+    },
+    {
+      "path": "tests/test_windows.py",
+      "git_blob": "acdfaf446f8405fdd3d4d3d8b4cfa801e438c136",
+      "size_bytes": 3348
+    },
+    {
+      "path": "tools/build_wazuh_exporter.py",
+      "git_blob": "e98cfd0c167f2712b3f8432f8e18e7e92257eeb6",
+      "size_bytes": 6136
+    },
+    {
+      "path": "tools/check_file_recovery.py",
+      "git_blob": "7795358457fba8b871ff63c0453ccffca57103ba",
+      "size_bytes": 4384
+    },
+    {
+      "path": "tools/check_live_eve.py",
+      "git_blob": "6ef9876e3eb7d582116eec8c02bca0c193607124",
+      "size_bytes": 3643
+    },
+    {
+      "path": "tools/check_live_rotation.py",
+      "git_blob": "d4d5bbdec3b9391d54ddfd18472c8ead01ddaf7d",
+      "size_bytes": 4489
+    },
+    {
+      "path": "tools/check_live_sysmon.py",
+      "git_blob": "f255423e14ce99aa245032806a4b5ff288624950",
+      "size_bytes": 5188
+    },
+    {
+      "path": "tools/check_live_wazuh.py",
+      "git_blob": "6308c95f3271650a763c4581ca35afad8d7c9e3b",
+      "size_bytes": 7206
+    },
+    {
+      "path": "tools/check_snapshot_recovery.py",
+      "git_blob": "d88f2a710cf6fdbd34118c9a0492425accc3bd31",
+      "size_bytes": 5651
+    },
+    {
+      "path": "tools/check_sysmon_recovery.py",
+      "git_blob": "e02c307839333f3f3e644e68d23287793086b150",
+      "size_bytes": 7461
+    },
+    {
+      "path": "tools/check_wazuh_maintenance.py",
+      "git_blob": "65974028606cf3eb91eae966deb7977dc89b7cfb",
+      "size_bytes": 19136
+    },
+    {
+      "path": "tools/fetch_wazuh_archive.py",
+      "git_blob": "7fd2fc005f3abcfcc0e6c0abb2cfe0361a685188",
+      "size_bytes": 6369
+    },
+    {
+      "path": "tools/ingest_eve_once.py",
+      "git_blob": "cdae5ab3e8ea0e0b581502b5f382c8c5a50c5a71",
+      "size_bytes": 2538
+    },
+    {
+      "path": "tools/inspect_wazuh_maintenance.py",
+      "git_blob": "4be1622de3ea70e53e3729403c8794ca6f03b05f",
+      "size_bytes": 5425
+    },
+    {
+      "path": "tools/poll_wazuh.py",
+      "git_blob": "16ae2b1bceca4410875c59d7f8d3b3541f9289c4",
+      "size_bytes": 8219
+    },
+    {
+      "path": "tools/recover_wazuh_checkpoint.py",
+      "git_blob": "a286bfcbfe137f6674ea8846a3bedfae968e9c70",
+      "size_bytes": 8954
+    },
+    {
+      "path": "tools/run_collectors.py",
+      "git_blob": "c6773fd4d08e292f53b697633621154955cfd812",
+      "size_bytes": 17349
+    },
+    {
+      "path": "tools/start_collectors.py",
+      "git_blob": "48dcfc37e984de3c90ce478006b0046df4073d7b",
+      "size_bytes": 1190
+    },
+    {
+      "path": "tools/sysmon_bookmarks.ps1",
+      "git_blob": "c196eb421b6a1c83448d996fecc30602b4c81138",
+      "size_bytes": 1585
+    },
+    {
+      "path": "tools/sysmon_reader.ps1",
+      "git_blob": "eb307f70fb8f25152e7015e84d0e9746ac97ab06",
+      "size_bytes": 6236
+    },
+    {
+      "path": "tools/verify_normalization.py",
+      "git_blob": "b677759977ec6c87ca08c48c2dfb4d9388daf58d",
+      "size_bytes": 3197
+    }
+  ],
+  "self_reference": "This manifest omits its own digest to avoid circular hashing. The external upload-pack files.tsv includes its digest."
+}

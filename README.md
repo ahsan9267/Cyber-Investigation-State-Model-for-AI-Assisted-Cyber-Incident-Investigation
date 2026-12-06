@@ -4,8 +4,10 @@ AI-assisted persistent cyber incident investigation — BS Cyber Security Final 
 
 SPINE retains source evidence and investigation context across related security
 alerts and telemetry. This repository publishes the Step 1 telemetry foundation
-and the Step 2 ingestion and normalization source. Later investigation stages
-and local LLM reasoning are outside this source release.
+and the Step 2 ingestion and normalization source, followed by Step 3 alert
+association and the Step 4 persistent manager publication. Later worker
+implementations and local LLM reasoning remain outside this source release;
+shared schema prerequisites and retained lifecycle hooks are documented explicitly.
 
 ## Start here
 
@@ -16,6 +18,8 @@ and local LLM reasoning are outside this source release.
 - [Step 1 verification](docs/step-01-telemetry/validation.md)
 - [Step 2 implementation](docs/step-02-ingestion-normalization/README.md)
 - [Step 2 verification](docs/step-02-ingestion-normalization/verification.md)
+- [Step 3 alert association](docs/step-03-alert-association/README.md)
+- [Step 4 persistent manager](docs/step-04-persistent-manager/README.md)
 - [Contribution guide](CONTRIBUTING.md)
 
 ## Repository layout
@@ -25,7 +29,7 @@ and local LLM reasoning are outside this source release.
 | `src/spine/` | Shared records, source adapters, normalization, storage and reader recovery |
 | `tools/` | Collector entry points, Windows readers and offline verification |
 | `scripts/windows/` | Published Step 1 log-maintenance script |
-| `sql/` | Ordered Step 2 ingestion migrations 001-007 |
+| `sql/` | Ingestion 001-007, manager schema and shared prerequisites 008-028 |
 | `config/` | Step 1 sensor examples and Step 2 public identity mappings |
 | `tests/` | Unit regressions and explicitly synthetic fixtures |
 | `docs/` | Proposal, architecture, milestone implementation and verification |
@@ -40,7 +44,9 @@ files in these folders, rather than as embedded release ZIPs.
 | --- | --- |
 | Step 1: security telemetry | Milestones A and B: collection examples, diagnostic signature, log maintenance, operations and dated verification |
 | Step 2: ingestion and normalization | Three-source parsing, evidence-preserving records, replay/conflict handling, checkpoints/recovery, SQL, collector tools and synthetic tests |
-| Steps 3-7 | Not included in this source release |
+| Step 3: alert association | Contextual routing, separate prototypes, annotations and verification source |
+| Step 4: persistent manager | Durable manager source, retained handoffs, lifecycle hooks and documented schema prerequisites |
+| Steps 5-7 workers | Not published here; deferred lifecycle providers and shared schema contracts are documented with Step 4 |
 
 Step 1 Milestones A and B are published within their documented laboratory
 scope. The maintenance script, task example, operations runbook and dated
@@ -59,11 +65,13 @@ $env:PYTHONPATH = Join-Path (Get-Location).Path 'src'
 & .\.venv\Scripts\python.exe -B tools\verify_normalization.py
 ```
 
-Both publication parts are required. The verified combined source passed 118
-unit tests and all four frozen normalization scenarios: 41 records and 23 field
-checks. These checks use synthetic input and temporary files, without starting
+Both Step 2 publication parts are required. The historical Step 2 source at
+`b377734` passed 118 unit tests and all four frozen normalization scenarios:
+41 records and 23 field checks. These checks use synthetic input and temporary files, without starting
 sensors, attack traffic or a database. They do not establish live scenario
-acceptance or validate later investigation stages.
+acceptance or validate later investigation stages. The added Step 3 and Step 4
+verification source has not been rerun as part of this publication pack; consult
+the stage guides before choosing a current verification command.
 
 ## Lab operation
 
