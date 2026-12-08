@@ -31,8 +31,10 @@ $env:PYTHONPATH = Join-Path (Get-Location).Path 'src'
 & .\.venv\Scripts\python.exe -B tools\verify_normalization.py
 ```
 
-The first command discovers this publication's Step 2 regression subset. The
-second reads frozen synthetic fixtures, verifies their hashes, normalizes every
+On the integrated Part 1 branch, the first command discovers the full unit
+suite, including tests from Steps 3 and 4. The 118-test result above comes from
+the original Step 2 publication. The second command reads frozen synthetic
+fixtures, verifies their hashes, normalizes every
 record twice, checks raw preservation and replay identity, and checks the 23
 predefined field expectations. It never calls the association engine.
 

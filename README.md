@@ -24,22 +24,22 @@ SPINE turns security alerts into evidence-backed investigation cases. Given rela
 ```mermaid
 flowchart TD
     alerts["In-scope alerts from Wazuh or Suricata"] --> ingest["Normalize alerts and preserve originals"]
-    ingest --> link{"Supported case link?"}
-    link -->|Yes| attach["Extend existing case"]
-    link -->|No| create["Open separate case"]
-    attach --> persist["Save decision, revision and investigation work"]
+    ingest --> link{"Step 3: Clear match to one case?"}
+    link -->|Yes| attach["Recommend the existing case"]
+    link -->|No| create["Recommend a new case"]
+    attach --> persist["Step 4: Apply and persist the route"]
     create --> persist
 ```
 
-SPINE investigates alerts generated upstream. The development-lab intake checks configured detector sources and rules before normalizing alerts for case association. Sysmon telemetry provides supporting evidence, such as the process GUIDs used to link the child to its parent.
+SPINE investigates alerts generated upstream. The development-lab intake checks configured detector sources and rules before normalizing alerts for case association. Sysmon telemetry provides supporting evidence, such as the process GUIDs used to link the child to its parent. The Investigation Manager applies the association recommendation and persists the decision, case state and investigation work.
 
 ## Live demonstration
 
-On **7 December 2026**, the controlled Windows development-lab run produced **three expected case routes across two cases**. Each route was verified against the persisted case state.
+On **7 December 2026**, the Windows development lab verified **three expected routes across two cases** against the persisted case state. The run used association policy `alert_association/1.7.0`. The published Step 3 snapshot documents policy `alert_association/1.6.0`. [Step 3 published scope](docs/step-03-alert-association/README.md)
 
 | Control | Observed outcome |
 | --- | --- |
-| Ordinary PowerShell administration | Recorded by Sysmon and Wazuh under a rule outside the lab investigation profile |
+| Ordinary PowerShell administration | Sysmon recorded the process. Its Wazuh alert was outside the lab investigation profile, so it created no case work. |
 | Parent PowerShell process | Opened the paired case at revision 1 |
 | Child process with a matching parent GUID | Joined the paired case at revision 2 |
 | Independent PowerShell process | Opened a separate case at revision 1 |
@@ -50,7 +50,7 @@ The PowerShell demo exercises the Sysmon and Wazuh path. Step 1's Suricata captu
 
 1. Follow the data flow in the architecture and use the Part 1 table to map each stage to its saved output.
 2. Read the telemetry verification and normalization notes for the source and evidence contracts.
-3. Use the Part 1 verification guide to review the live run and reproduce the offline Step 2 checks.
+3. Use the Part 1 verification guide to review the lab results and run the offline checks.
 
 Configuration examples are under `config/`. The telemetry operations guide documents the Windows service lifecycle and lab-specific adaptations. [Configuration](config/README.md) · [Telemetry operations](docs/step-01-telemetry/operations.md) · [Contributing](CONTRIBUTING.md)
 

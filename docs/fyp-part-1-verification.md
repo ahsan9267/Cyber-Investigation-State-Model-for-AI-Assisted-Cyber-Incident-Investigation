@@ -13,7 +13,7 @@ On 7 December 2026, the guarded Windows lab run verified three expected routing 
 | Child PowerShell process | Child's `ParentProcessGuid` matches the parent's `ProcessGuid` | `EXISTING_CASE`, paired case revision 2 |
 | Independent PowerShell process | Its own native process identity and no supported association to the pair | `NEW_CASE`, independent case revision 1 |
 
-This result comes from the development-lab runtime and verifies the controlled endpoint sequence. Step 1's dated telemetry record covers the separate Suricata EVE forwarding and capture checks. [Telemetry verification record](step-01-telemetry/validation.md)
+This result comes from the development-lab runtime using association policy `alert_association/1.7.0`. The published Step 3 snapshot documents `alert_association/1.6.0`. Step 1's dated telemetry record covers the separate Suricata EVE forwarding and capture checks. [Telemetry verification record](step-01-telemetry/validation.md)
 
 ## Trace a decision during the demonstration
 
@@ -24,7 +24,7 @@ This result comes from the development-lab runtime and verifies the controlled e
 
 The evidence for a supported association comes from the endpoint records. The manager persists the route so a reviewer can explain why the case changed and retrieve the same decision later.
 
-## Offline Step 2 checks
+## Offline verification
 
 Use Python 3.10 or later. From the repository root in Git Bash:
 
@@ -36,7 +36,7 @@ PYTHONPATH=src python -B -m unittest discover -s tests -p 'test_*.py' -v
 PYTHONPATH=src python -B tools/verify_normalization.py
 ```
 
-The published Step 2 baseline passed 118 unit tests and four frozen normalization scenarios, covering 41 records and 23 field checks. The recorded run used synthetic fixtures. [Step 2 verification record](step-02-ingestion-normalization/verification.md)
+The first verification command discovers the integrated Part 1 unit suite. The second checks the frozen Step 2 normalization fixtures, covering four scenarios, 41 records and 23 field checks. The historical Step 2 publication recorded 118 unit tests against its own snapshot. [Step 2 verification record](step-02-ingestion-normalization/verification.md)
 
 For database setup and operational tools, review the migration and collector prerequisites first. [Database prerequisites](../sql/README.md) · [Collector operation](step-02-ingestion-normalization/storage-and-collectors.md)
 

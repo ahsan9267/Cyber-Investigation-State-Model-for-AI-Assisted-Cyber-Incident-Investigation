@@ -1,0 +1,2 @@
+# Match the exact Windows fixture bytes recorded in the SHA-256 manifest.
+tests/fixtures/synthetic_v1/** text eol=crlf
