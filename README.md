@@ -23,17 +23,15 @@ SPINE turns security alerts into evidence-backed investigation cases. Given rela
 
 ```mermaid
 flowchart TD
-    sources["Sysmon, Wazuh and Suricata EVE"] --> ingest["Normalize and preserve source records"]
-    ingest --> admit{"Eligible alert?"}
-    admit -->|No| telemetry["Retain as telemetry"]
-    admit -->|Yes| link{"Supported case link?"}
+    alerts["In-scope alerts from Wazuh or Suricata"] --> ingest["Normalize alerts and preserve originals"]
+    ingest --> link{"Supported case link?"}
     link -->|Yes| attach["Extend existing case"]
     link -->|No| create["Open separate case"]
     attach --> persist["Save decision, revision and investigation work"]
     create --> persist
 ```
 
-For the PowerShell test below, the case link is grounded in the native Sysmon process lineage. The child event carries a parent process GUID that matches the earlier process.
+SPINE investigates alerts generated upstream. The development-lab intake checks configured detector sources and rules before normalizing alerts for case association. Sysmon telemetry provides supporting evidence, such as the process GUIDs used to link the child to its parent.
 
 ## Live demonstration
 
@@ -41,7 +39,7 @@ On **7 December 2026**, the controlled Windows development-lab run produced **th
 
 | Control | Observed outcome |
 | --- | --- |
-| Ordinary PowerShell administration | Captured by Sysmon and excluded from case work |
+| Ordinary PowerShell administration | Recorded by Sysmon and Wazuh under a rule outside the lab investigation profile |
 | Parent PowerShell process | Opened the paired case at revision 1 |
 | Child process with a matching parent GUID | Joined the paired case at revision 2 |
 | Independent PowerShell process | Opened a separate case at revision 1 |

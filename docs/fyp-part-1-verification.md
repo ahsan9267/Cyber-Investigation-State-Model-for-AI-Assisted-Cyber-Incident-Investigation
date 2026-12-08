@@ -8,7 +8,7 @@ On 7 December 2026, the guarded Windows lab run verified three expected routing 
 
 | Input | Source evidence to inspect | Saved outcome |
 | --- | --- | --- |
-| Ordinary PowerShell administration | Native Sysmon process event and admission result | No eligible case work |
+| Ordinary PowerShell administration | Native Sysmon process event and Wazuh rule outside the lab investigation profile | Excluded from automatic case work |
 | Parent PowerShell process | Wazuh alert bound to the native Sysmon record and process GUID | `NEW_CASE`, paired case revision 1 |
 | Child PowerShell process | Child's `ParentProcessGuid` matches the parent's `ProcessGuid` | `EXISTING_CASE`, paired case revision 2 |
 | Independent PowerShell process | Its own native process identity and no supported association to the pair | `NEW_CASE`, independent case revision 1 |
