@@ -1,96 +1,63 @@
 # SPINE
 
-AI-assisted persistent cyber incident investigation — BS Cyber Security Final Year Project.
+**Cyber Investigation State Model for AI-Assisted Cyber Incident Investigation**
 
-SPINE retains source evidence and investigation context across related security
-alerts and telemetry. This repository publishes the Step 1 telemetry foundation
-and the Step 2 ingestion and normalization source, followed by Step 3 alert
-association and the Step 4 persistent manager publication. Later worker
-implementations and local LLM reasoning remain outside this source release;
-shared schema prerequisites and retained lifecycle hooks are documented explicitly.
+Final Year Project, Part 1 · BS Cyber Security · Riphah International University
 
-## Start here
+SPINE turns security alerts into evidence-backed investigation cases. Given related alerts, it preserves the source records, explains why they were grouped, and records the case revision and investigation work that follow. The Part 1 implementation covers the path from Windows and network telemetry through the Investigation Manager.
 
-- [Project proposal](docs/proposal/FYP_Final_Proposal.pdf)
-- [Architecture diagram](docs/architecture/detailed-architecture.png)
-- [Step 1 telemetry configuration](docs/step-01-telemetry/configuration.md)
-- [Step 1 operations](docs/step-01-telemetry/operations.md)
-- [Step 1 verification](docs/step-01-telemetry/validation.md)
-- [Step 2 implementation](docs/step-02-ingestion-normalization/README.md)
-- [Step 2 verification](docs/step-02-ingestion-normalization/verification.md)
-- [Step 3 alert association](docs/step-03-alert-association/README.md)
-- [Step 4 persistent manager](docs/step-04-persistent-manager/README.md)
-- [Contribution guide](CONTRIBUTING.md)
+[Architecture](docs/architecture/detailed-architecture.png) · [Part 1 verification](docs/fyp-part-1-verification.md) · [Project proposal](docs/proposal/FYP_Final_Proposal.pdf)
 
-## Repository layout
+## Part 1 implementation
 
-| Path | Contents |
-| --- | --- |
-| `src/spine/` | Shared records, source adapters, normalization, storage and reader recovery |
-| `tools/` | Collector entry points, Windows readers and offline verification |
-| `scripts/windows/` | Published Step 1 log-maintenance script |
-| `sql/` | Ingestion 001-007, manager schema and shared prerequisites 008-028 |
-| `config/` | Step 1 sensor examples and Step 2 public identity mappings |
-| `tests/` | Unit regressions and explicitly synthetic fixtures |
-| `docs/` | Proposal, architecture, milestone implementation and verification |
+| Step | Component | What the reviewer can inspect |
+| --- | --- | --- |
+| 1 | Security telemetry and alerts | Wazuh, Windows Sysmon and Suricata EVE configuration, source identity, and dated collection checks |
+| 2 | Ingestion and normalization | A common event representation, original records, hashes, normalized fields, and source provenance |
+| 3 | Alert-to-case association | An auditable decision to open or extend a case, including the process evidence that supports the decision |
+| 4 | Investigation Manager | Persisted routing decisions, case membership and revisions, and work for the resulting investigation |
 
-Runtime logs, checkpoints, credential files, database dumps and virtual
-environments are excluded from version control. Source code is published as
-files in these folders, rather than as embedded release ZIPs.
+[Step 1 telemetry](docs/step-01-telemetry/configuration.md) · [Step 2 ingestion](docs/step-02-ingestion-normalization/README.md) · [Step 3 association](docs/step-03-alert-association/README.md) · [Step 4 manager](docs/step-04-persistent-manager/README.md)
 
-## Published scope
+## How an alert becomes a case
 
-| Stage | Repository scope |
-| --- | --- |
-| Step 1: security telemetry | Milestones A and B: collection examples, diagnostic signature, log maintenance, operations and dated verification |
-| Step 2: ingestion and normalization | Three-source parsing, evidence-preserving records, replay/conflict handling, checkpoints/recovery, SQL, collector tools and synthetic tests |
-| Step 3: alert association | Contextual routing, separate prototypes, annotations and verification source |
-| Step 4: persistent manager | Durable manager source, retained handoffs, lifecycle hooks and documented schema prerequisites |
-| Steps 5-7 workers | Not published here; deferred lifecycle providers and shared schema contracts are documented with Step 4 |
-
-Step 1 Milestones A and B are published within their documented laboratory
-scope. The maintenance script, task example, operations runbook and dated
-verification remain available alongside the existing configuration. Source
-publication should not be mistaken for a new live sensor test.
-
-## Run the offline Step 2 checks
-
-Use Python 3.10 or later. In PowerShell, from the repository root:
-
-```powershell
-python -m venv .venv
-& .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-$env:PYTHONPATH = Join-Path (Get-Location).Path 'src'
-& .\.venv\Scripts\python.exe -B -m unittest discover -s tests -p 'test_*.py' -v
-& .\.venv\Scripts\python.exe -B tools\verify_normalization.py
+```mermaid
+flowchart TD
+    sources["Sysmon, Wazuh and Suricata EVE"] --> ingest["Normalize and preserve source records"]
+    ingest --> admit{"Eligible alert?"}
+    admit -->|No| telemetry["Retain as telemetry"]
+    admit -->|Yes| link{"Supported case link?"}
+    link -->|Yes| attach["Extend existing case"]
+    link -->|No| create["Open separate case"]
+    attach --> persist["Save decision, revision and investigation work"]
+    create --> persist
 ```
 
-Both Step 2 publication parts are required. The historical Step 2 source at
-`b377734` passed 118 unit tests and all four frozen normalization scenarios:
-41 records and 23 field checks. These checks use synthetic input and temporary files, without starting
-sensors, attack traffic or a database. They do not establish live scenario
-acceptance or validate later investigation stages. The added Step 3 and Step 4
-verification source has not been rerun as part of this publication pack; consult
-the stage guides before choosing a current verification command.
+For the PowerShell test below, the case link is grounded in the native Sysmon process lineage. The child event carries a parent process GUID that matches the earlier process.
 
-## Lab operation
+## Live demonstration
 
-Step 1 uses a Wazuh 4.14.5 manager and Windows agent, Sysmon 15.21, Suricata
-8.0.7 and Npcap. SID 1000001 revision 2 is a diagnostic ICMP Echo Request rule,
-not a production detection ruleset. See the existing
-[configuration](docs/step-01-telemetry/configuration.md) and
-[log lifecycle](docs/step-01-telemetry/log-lifecycle.md) documents. The published
-[maintenance script](scripts/windows/Suricata-LogMaintenance.ps1) and
-[task example](config/windows/FYP-Suricata-LogMaintenance.example.xml) are
-covered by the [operations runbook](docs/step-01-telemetry/operations.md).
+On **7 December 2026**, the controlled Windows development-lab run produced **three expected case routes across two cases**. Each route was verified against the persisted case state.
 
-The deployed laptop uses on-demand collection. Its installed `Start-FYP.cmd`
-and `Stop-FYP.cmd` controller belongs to the later runtime and is not shipped in
-this release. Review [database prerequisites](sql/README.md) and
-[collector deployment defaults](docs/step-02-ingestion-normalization/storage-and-collectors.md)
-before running operational tools on a different host.
+| Control | Observed outcome |
+| --- | --- |
+| Ordinary PowerShell administration | Captured by Sysmon and excluded from case work |
+| Parent PowerShell process | Opened the paired case at revision 1 |
+| Child process with a matching parent GUID | Joined the paired case at revision 2 |
+| Independent PowerShell process | Opened a separate case at revision 1 |
 
-## Academic project
+The PowerShell demo exercises the Sysmon and Wazuh path. Step 1's Suricata capture and forwarding have their own verification record. [What was checked and how to read the results](docs/fyp-part-1-verification.md)
 
-Muhammad Ahsan Qureshi and Mubbashir Ahmed, supervised by Syed Yawar Abbas.
-BS Cyber Security, Faculty of Computing, Riphah International University.
+## Review this repository
+
+1. Follow the data flow in the architecture and use the Part 1 table to map each stage to its saved output.
+2. Read the telemetry verification and normalization notes for the source and evidence contracts.
+3. Use the Part 1 verification guide to review the live run and reproduce the offline Step 2 checks.
+
+Configuration examples are under `config/`. The telemetry operations guide documents the Windows service lifecycle and lab-specific adaptations. [Configuration](config/README.md) · [Telemetry operations](docs/step-01-telemetry/operations.md) · [Contributing](CONTRIBUTING.md)
+
+## Project team
+
+Muhammad Ahsan Qureshi and Mubbashir Ahmed
+
+Supervisor **Syed Yawar Abbas**, Faculty of Computing, Riphah International University
